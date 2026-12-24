@@ -101,16 +101,19 @@ function LexileScale({ lexile, low, high, showTiers = false }) {
 }
 
 function ConvergenceChart({ responses, stability, previewTarget = null, compact = false }) {
-  const width = 760;
-  const height = compact ? 124 : 210;
-  const padL = 46;
-  const padR = 20;
-  const padT = compact ? 12 : 18;
-  const padB = compact ? 22 : 28;
+  const width = compact ? 560 : 680;
+  const height = compact ? 156 : 220;
+  const padL = compact ? 52 : 50;
+  const padR = compact ? 16 : 20;
+  const padT = compact ? 14 : 22;
+  const padB = compact ? 26 : 30;
   const innerW = width - padL - padR;
   const innerH = height - padT - padB;
   const yMin = 100;
   const yMax = 1520;
+  const labelSize = compact ? 13 : 12;
+  const tickSize = compact ? 12 : 11;
+  const nodeR = compact ? 5.8 : 5.4;
 
   const totalSlots = Math.max(
     compact ? 12 : 10,
@@ -158,10 +161,10 @@ function ConvergenceChart({ responses, stability, previewTarget = null, compact 
             />
             <text
               x={padL - 8}
-              y={yOf(val) + 3.5}
+              y={yOf(val) + 4}
               textAnchor="end"
-              fontSize="10.5"
-              fill="#757f8e"
+              fontSize={labelSize}
+              fill="#6a7484"
             >
               {val}L
             </text>
@@ -172,19 +175,19 @@ function ConvergenceChart({ responses, stability, previewTarget = null, compact 
           <g>
             <rect
               x={Math.max(padL, bandX1 - 8)}
-              y={bandY1 - 4}
+              y={bandY1 - 5}
               width={Math.max(16, bandX2 - bandX1 + 16)}
-              height={Math.max(10, bandY2 - bandY1 + 8)}
+              height={Math.max(12, bandY2 - bandY1 + 10)}
               rx="6"
               fill={bandFill}
               stroke={bandStroke}
-              strokeWidth="1"
+              strokeWidth="1.2"
             />
             {!compact && (
               <text
-                x={Math.max(padL + 4, bandX1)}
-                y={Math.max(padT + 10, bandY1 - 8)}
-                fontSize="10.5"
+                x={Math.max(padL + 4, Math.min(width - padR - 135, bandX1))}
+                y={Math.max(padT - 6, bandY1 - 9)}
+                fontSize="12"
                 fontWeight="600"
                 fill={stability.isStable ? '#1f6346' : '#8f4720'}
               >
@@ -205,8 +208,8 @@ function ConvergenceChart({ responses, stability, previewTarget = null, compact 
               strokeDasharray="5 5"
               strokeOpacity="0.45"
             />
-            <circle cx={xOf(0)} cy={yOf(previewTarget)} r="5" fill="#fffdf9" stroke="#b56538" strokeWidth="2" />
-            <text x={xOf(0) + 12} y={yOf(previewTarget) + 3.5} fontSize="11" fill="#8f4720">
+            <circle cx={xOf(0)} cy={yOf(previewTarget)} r={nodeR} fill="#fffdf9" stroke="#b56538" strokeWidth="2.4" />
+            <text x={xOf(0) + 12} y={yOf(previewTarget) + 4.5} fontSize={labelSize} fill="#8f4720">
               首题起点 {formatLexile(previewTarget)}
             </text>
           </g>
@@ -216,7 +219,7 @@ function ConvergenceChart({ responses, stability, previewTarget = null, compact 
           <polyline
             fill="none"
             stroke="#1a375b"
-            strokeWidth={compact ? 1.8 : 2.2}
+            strokeWidth={compact ? 2.4 : 2.3}
             strokeLinejoin="round"
             strokeLinecap="round"
             points={linePoints}
@@ -231,16 +234,16 @@ function ConvergenceChart({ responses, stability, previewTarget = null, compact 
               x2={xOf(responses.length)}
               y2={yOf(previewTarget)}
               stroke="#b56538"
-              strokeWidth="1.6"
+              strokeWidth="2"
               strokeDasharray="4 4"
             />
             <circle
               cx={xOf(responses.length)}
               cy={yOf(previewTarget)}
-              r={compact ? 4 : 4.5}
+              r={compact ? 5.2 : 4.8}
               fill="#fffdf9"
               stroke="#b56538"
-              strokeWidth="2"
+              strokeWidth="2.4"
             />
           </g>
         )}
@@ -250,26 +253,26 @@ function ConvergenceChart({ responses, stability, previewTarget = null, compact 
             key={r.id}
             cx={xOf(i)}
             cy={yOf(r.lexile)}
-            r={compact ? 4.2 : 5}
+            r={nodeR}
             fill={r.correct ? '#1f6346' : '#fffdf9'}
             stroke={r.correct ? '#1f6346' : '#a43535'}
-            strokeWidth={r.correct ? 1.5 : 2.2}
+            strokeWidth={r.correct ? 1.8 : 2.6}
           >
             <title>{`第 ${i + 1} 题 · ${formatLexile(r.lexile)} · ${r.correct ? '正确' : '错误'}`}</title>
           </circle>
         ))}
 
         {responses.map((r, i) => {
-          const step = responses.length > 18 ? 3 : responses.length > 12 ? 2 : 1;
+          const step = responses.length > 18 ? 3 : responses.length > 11 ? 2 : 1;
           if (i % step !== 0 && i !== responses.length - 1) return null;
           return (
             <text
               key={`x-${r.id}`}
               x={xOf(i)}
-              y={height - 6}
+              y={height - 7}
               textAnchor="middle"
-              fontSize="10"
-              fill="#757f8e"
+              fontSize={tickSize}
+              fill="#6a7484"
             >
               {i + 1}
             </text>
