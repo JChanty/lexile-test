@@ -1,9 +1,9 @@
 // 自适应蓝思值估算与英文文本难度评估纯逻辑（无框架依赖，便于单测）。
 
-export const STABLE_WINDOW = 10;
+export const STABLE_WINDOW = 7;
 export const STABLE_RANGE = 180;
 export const MAX_QUESTIONS = 30;
-export const MIN_MANUAL_FINISH = 12;
+export const MIN_MANUAL_FINISH = 9;
 export const INITIAL_STEP = 280;
 export const MIN_STEP = 30;
 export const QUESTION_MIN = 150;
@@ -35,10 +35,10 @@ export const LEVEL_BANDS = [
   {
     max: 550,
     title: '基础读者',
-    usGrade: 'G2 – G3',
+    usGrade: 'G1 – G3',
     cefr: 'A1+ – A2',
     cnRef: '小学高年级',
-    books: ['Magic Tree House', 'Nate the Great', 'Mercy Watson'],
+    books: ['Magic Tree House (240–590L)', 'Nate the Great', 'Mercy Watson'],
     tip: '可从图少字多的初级章节书入手，重点掌握时间与因果连接词。',
   },
   {
@@ -47,25 +47,25 @@ export const LEVEL_BANDS = [
     usGrade: 'G3 – G5',
     cefr: 'A2+ – B1',
     cnRef: '初中阶段',
-    books: ["Charlotte's Web", 'Matilda', 'The Secret Garden'],
+    books: ["Charlotte's Web (680L)", 'The Giver (760L)', 'Matilda'],
     tip: '适合经典儿童文学与轻科普，尝试根据上下文猜词而不是逐词查字典。',
   },
   {
     max: 1050,
     title: '独立读者',
-    usGrade: 'G6 – G8',
+    usGrade: 'G5 – G8',
     cefr: 'B1+ – B2',
     cnRef: '高中 / CET-4',
-    books: ['The Giver', 'Harry Potter Series', 'Wonder'],
+    books: ['Harry Potter Series (880L+)', 'The Secret Garden', 'Holes'],
     tip: '能稳定理解较长复合句，适合转向青少年小说与主流新闻特写。',
   },
   {
     max: 1250,
     title: '高阶读者',
-    usGrade: 'G9 – G11',
+    usGrade: 'G8 – G11',
     cefr: 'B2+ – C1',
     cnRef: 'CET-6 / 雅思 6.5–7',
-    books: ['To Kill a Mockingbird', '1984', 'The Catcher in the Rye'],
+    books: ['1984 (1090L)', 'Animal Farm', 'The Catcher in the Rye'],
     tip: '具备较强的推断与主旨把握能力，可挑战深度社科读物与原版小说。',
   },
   {
@@ -290,7 +290,8 @@ export function estimateTextLexile(rawText) {
     return null;
   }
 
-  const sentenceMatches = text.match(/[^.!?;\n]+[.!?;\n]*/g) || [text];
+  const masked = text.replace(/(\d)\.(\d)/g, '$1_$2');
+  const sentenceMatches = masked.match(/[^.!?\n]+[.!?\n]*/g) || [masked];
   const sentences = sentenceMatches.filter((s) => /[A-Za-z]{2,}/.test(s)).length || 1;
   const syllables = words.reduce((sum, w) => sum + countSyllables(w), 0);
   const asl = words.length / sentences;

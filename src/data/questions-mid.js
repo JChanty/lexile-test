@@ -5,7 +5,7 @@ export const MID_QUESTIONS = [
     lexile: 570,
     title: 'Arches Over the River',
     passage:
-      'Stone bridges built hundreds of years ago often use curved arches underneath. Rather than letting heavy weight press straight down on the middle, an arch spreads that force outward toward the riverbanks, helping the bridge stay strong.',
+      'Old stone bridges often use curved arches underneath. Heavy weight would otherwise press straight down on the middle. Instead, an arch spreads that force outward toward both riverbanks. This simple shape helps the whole bridge stay strong.',
     question: 'What is the main job of a bridge’s arch?',
     options: ['To carry weight out toward the sides.', 'To give fish a shady place to swim.', 'To make the bridge cheaper to paint.', 'To stop boats from passing under it.'],
     answer: 0,
@@ -16,7 +16,7 @@ export const MID_QUESTIONS = [
     lexile: 585,
     title: 'The Paperboy’s Shortcut',
     passage:
-      'Every morning, Caleb rode his bike past the bakery to deliver newspapers along Elm Street. One Tuesday he tried cutting through the muddy park to save five minutes, but his tires spun in the damp grass, making him ten minutes late instead.',
+      'Every morning, Caleb rode his bike past the bakery. He delivered newspapers along Elm Street. One Tuesday he tried a shortcut through the muddy park to save five minutes. Instead, his tires spun in damp grass and made him ten minutes late.',
     question: 'What happened when Caleb took the shortcut?',
     options: ['He saved half an hour.', 'He ended up arriving later than usual.', 'He lost all his newspapers.', 'He found a faster paved road.'],
     answer: 1,
@@ -27,7 +27,7 @@ export const MID_QUESTIONS = [
     lexile: 600,
     title: 'How Penguins Stay Warm',
     passage:
-      'Emperor penguins live in one of the coldest places on Earth, yet they spend winter standing on thick sea ice. Beneath their tightly packed feathers lies a layer of fat that traps heat, while large groups huddle shoulder to shoulder to block biting winds.',
+      'Emperor penguins live in one of Earth’s coldest places. They spend winter standing on thick sea ice. Beneath tightly packed feathers sits a layer of fat that traps heat. Large groups also huddle shoulder to shoulder to block biting winds.',
     question: 'Why do penguins stand close together in big groups?',
     options: ['To hide eggs from flying eagles.', 'To practice swimming faster.', 'To shield one another from cold wind.', 'To scare away seals near the shore.'],
     answer: 2,
@@ -38,7 +38,7 @@ export const MID_QUESTIONS = [
     lexile: 615,
     title: 'The Market Clock',
     passage:
-      'Every Sunday, the town square turned into a noisy market. At noon, when the old tower clock rang twelve times, farmers lowered their prices on leftover vegetables. Shoppers who arrived late sometimes paid half as much, though the best tomatoes were usually gone.',
+      'Every Sunday, the town square turned into a noisy market. At noon, the old tower clock rang twelve times. Farmers then lowered prices on leftover vegetables. Late shoppers sometimes paid half as much. Still, the best tomatoes were usually gone by then.',
     question: 'What trade-off did late shoppers face?',
     options: ['They got fresher fruit but waited longer.', 'They paid higher prices to skip the crowd.', 'They helped farmers pack up their carts.', 'They spent less money but had fewer good choices.'],
     answer: 3,
@@ -49,7 +49,7 @@ export const MID_QUESTIONS = [
     lexile: 630,
     title: 'The Lighthouse Keeper’s Log',
     passage:
-      'Before electric bulbs brightened the coast, lighthouse keepers climbed winding stairs every evening to trim oil lamps. They also wrote weather notes inside heavy leather journals, helping future sailors learn which months brought sudden fog and dangerous waves.',
+      'Long ago, electric bulbs did not brighten the coast. Lighthouse keepers climbed winding stairs each night to trim oil lamps. They also wrote weather notes inside heavy leather journals. Those notes helped future sailors spot which months brought sudden fog and dangerous waves.',
     question: 'Why were the keepers’ weather notes useful to sailors?',
     options: ['They revealed seasonal patterns of fog and rough seas.', 'They listed the lowest prices for ship timber.', 'They taught crews how to repair torn sails.', 'They showed where buried treasure sat underwater.'],
     answer: 0,
@@ -60,7 +60,7 @@ export const MID_QUESTIONS = [
     lexile: 645,
     title: 'A Change of Plans',
     passage:
-      'Elena had practiced her flute solo for weeks before the outdoor picnic concert. When thunder rumbled overhead just as families spread their blankets, everyone hurried into the wooden gym instead. The echoes sounded slightly louder indoors, yet the applause felt even warmer.',
+      'Elena practiced her flute solo for weeks before the outdoor concert. Right as families spread blankets, thunder rumbled overhead. Everyone hurried into the wooden gym instead. The echoes sounded slightly louder indoors. Even so, the applause felt even warmer than she expected.',
     question: 'How did the storm change Elena’s performance?',
     options: ['It forced her to cancel the solo.', 'It moved the concert inside with stronger echoes.', 'It made the audience leave early.', 'It broke her flute before she began.'],
     answer: 1,
@@ -71,7 +71,7 @@ export const MID_QUESTIONS = [
     lexile: 660,
     title: 'Ears Built for the Desert',
     passage:
-      'The fennec fox is no bigger than a house cat, yet its ears stretch nearly six inches long. Those oversized ears do more than catch faint sounds of insects under the sand. Blood flowing close to the thin skin releases extra body heat into the dry desert air.',
+      'The fennec fox is no bigger than a house cat. Yet its ears stretch nearly six inches long. Those oversized ears catch faint sounds of insects under the sand. They do more than hear well, though. Blood flowing close to the thin skin releases extra body heat into dry desert air.',
     question: 'Besides hearing well, how do a fennec fox’s large ears help it survive?',
     options: ['They store rainwater during dry months.', 'They block blowing sand from its eyes.', 'They let the fox cool down in hot weather.', 'They help it leap farther across dunes.'],
     answer: 2,
@@ -82,7 +82,7 @@ export const MID_QUESTIONS = [
     lexile: 675,
     title: 'Bees Without Maps',
     passage:
-      'When a honeybee discovers a field rich with blossoms, it flies back to the dark hive and performs a figure-eight dance. By varying the angle and length of the middle run, the bee tells its nestmates both the direction of the flowers relative to the sun and roughly how far away they sit.',
+      'A honeybee sometimes discovers a field rich with blossoms. It flies back to the dark hive right away. Inside, it performs a special figure-eight dance. The angle of the middle run shows the flowers’ direction relative to the sun. Its length tells nestmates roughly how far away they sit.',
     question: 'What information does the honeybee’s dance communicate?',
     options: ['The height of the tallest tree nearby.', 'How much rain will fall the next day.', 'Which bees should leave the colony forever.', 'Where and how far away good flowers are located.'],
     answer: 3,
@@ -93,7 +93,7 @@ export const MID_QUESTIONS = [
     lexile: 690,
     title: 'Rings Inside a Trunk',
     passage:
-      'Scientists studying a fallen pine can estimate both its age and past weather by inspecting the rings across the stump. Wide rings usually mark wet, mild years when growth came easily, while narrow, tightly packed rings often record long droughts or unusually cold summers.',
+      'Scientists study fallen pine trees to estimate their age. They inspect the rings across the stump to learn about past weather too. Wide rings usually mark wet, mild years when growth came easily. Narrow, tightly packed rings often record long droughts or unusually cold summers.',
     question: 'What does a cluster of very narrow tree rings suggest?',
     options: ['The tree experienced harsh, dry, or cold seasons.', 'The tree grew faster than neighboring plants.', 'Insects planted the seed twice.', 'The forest flooded every spring.'],
     answer: 0,
@@ -104,7 +104,7 @@ export const MID_QUESTIONS = [
     lexile: 705,
     title: 'A Different Kind of Win',
     passage:
-      'After losing his first two chess matches, Daniel wanted to quit the club. Instead of telling him to play harder, his coach asked him to replay each game and write down the exact moment he rushed a move. By the end of the term, Daniel still lost sometimes, but his mistakes stopped repeating.',
+      'Daniel lost his first two chess matches and wanted to quit the club. His coach did not tell him simply to play harder. Instead, she asked him to replay each game carefully. He wrote down the exact moment he rushed a move. By term’s end, his mistakes stopped repeating.',
     question: 'What is the main lesson of the passage?',
     options: ['Winning every game is the only way to enjoy chess.', 'Reviewing errors carefully leads to steady improvement.', 'Playing faster helps surprise stronger opponents.', 'New club members should avoid practicing with coaches.'],
     answer: 1,
@@ -115,7 +115,7 @@ export const MID_QUESTIONS = [
     lexile: 720,
     title: 'Singing Sand Dunes',
     passage:
-      'In a handful of deserts worldwide, hikers who slide down tall dunes hear a low, booming hum like a distant cello. Researchers believe the sound arises when millions of dry, rounded grains of matching size rub together at once, turning the shifting slope into a giant natural speaker.',
+      'In a few deserts worldwide, tall dunes seem to sing. Hikers sliding down the slope hear a low, booming hum like a distant cello. Scientists say the sound comes from millions of dry, rounded grains. When matching grains rub together at once, the shifting dune acts like a giant natural speaker.',
     question: 'What causes certain sand dunes to produce a humming sound?',
     options: ['Hidden rivers rushing inside solid rock.', 'Airplanes flying closely over the valley.', 'Uniform dry sand grains sliding against one another.', 'Deep holes carved by desert lizards.'],
     answer: 2,
@@ -126,7 +126,7 @@ export const MID_QUESTIONS = [
     lexile: 735,
     title: 'The Second Life of Bottles',
     passage:
-      'Throwing plastic bottles into a recycling bin helps only if the containers are clean and empty. When leftover soda spills over paper in a sorting truck, whole bundles of otherwise reusable cardboard can become too stained to process, ending up buried in a landfill after all.',
+      'Tossing plastic bottles in the recycling bin helps only if they are empty and clean. Suppose leftover soda spills onto paper inside a sorting truck. Whole bundles of reusable cardboard can become too stained to process. In the end, they get buried in a landfill after all.',
     question: 'Why does the author encourage rinsing bottles before recycling them?',
     options: ['Clean bottles melt into glass windows.', 'Dirty trucks refuse to drive on highways.', 'Cardboard absorbs plastic when left outdoors.', 'Food residue can ruin other recyclable items nearby.'],
     answer: 3,
@@ -137,7 +137,7 @@ export const MID_QUESTIONS = [
     lexile: 750,
     title: 'White Gold on Old Roads',
     passage:
-      'Before refrigerators existed, salt was one of the most valuable goods on earth because it kept meat and fish from spoiling during long winters. Entire trade routes across deserts and mountains grew around salt caravans, and some towns even collected taxes in sacks of salt.',
+      'Long before refrigerators existed, salt was one of the world’s most valuable goods. It kept meat and fish from spoiling during long winters. Entire trade routes across deserts and mountains grew around salt caravans. Some towns even collected taxes in sacks of salt.',
     question: 'Why was salt so valuable in ancient trade networks?',
     options: ['It allowed people to preserve food for later use.', 'It was rare to find anywhere near oceans.', 'It was the lightest material for building roads.', 'It could be melted down to make coins.'],
     answer: 0,
@@ -148,7 +148,7 @@ export const MID_QUESTIONS = [
     lexile: 765,
     title: 'The Repair Café',
     passage:
-      'Once a month, volunteers turn the community hall into a free repair café where neighbors bring wobbly chairs, silent lamps, and torn coats. Instead of fixing items behind a curtain, helpers invite owners to watch and try turning the screwdriver themselves, turning broken gadgets into shared lessons.',
+      'Once a month, volunteers turn the community hall into a free repair café. Neighbors bring wobbly chairs, silent lamps, and torn coats. Helpers do not fix items behind a curtain. Instead, they invite owners to watch and turn the screwdriver themselves. Broken gadgets become shared lessons.',
     question: 'What sets the repair café apart from a typical repair shop?',
     options: ['It charges double for old furniture.', 'It teaches visitors how to mend things alongside volunteers.', 'It only accepts brand-new electronic devices.', 'It requires customers to wait several months.'],
     answer: 1,
@@ -159,7 +159,7 @@ export const MID_QUESTIONS = [
     lexile: 780,
     title: 'How Migrating Birds Navigate',
     passage:
-      'Each autumn, songbirds weighing less than a coin travel thousands of miles to warmer grounds without pausing for directions. Scientists have discovered that they rely on multiple backup tools: the shifting position of the sun, familiar star patterns after dark, and even a faint sense of Earth’s magnetic field.',
+      'Each autumn, tiny songbirds fly thousands of miles to warmer grounds. They travel without pausing for directions. Scientists found that they rely on multiple backup tools. They track the shifting sun and familiar star patterns after dark. They even sense Earth’s faint magnetic field.',
     question: 'What does the passage emphasize about songbirds’ navigation?',
     options: ['They depend exclusively on city streetlights.', 'They memorize every single highway below them.', 'They combine several natural cues as backups.', 'They simply follow warmer ocean currents.'],
     answer: 2,
@@ -170,7 +170,7 @@ export const MID_QUESTIONS = [
     lexile: 795,
     title: 'Why Bread Rises',
     passage:
-      'When bakers mix yeast into flour and warm water, the microscopic fungi begin feeding on simple sugars in the dough. As they do, they release tiny bubbles of carbon dioxide. Stretchy strands of gluten trap this gas like thousands of minute balloons, causing the loaf to expand before it bakes.',
+      'Bakers mix yeast into flour and warm water. Right away, these microscopic fungi feed on simple sugars in the dough. As they feed, they release tiny bubbles of carbon dioxide. Stretchy strands of gluten trap this gas like minute balloons. That trapped gas makes the loaf expand before baking.',
     question: 'What role does gluten play when bread rises?',
     options: ['It turns warm water directly into sugar.', 'It kills yeast once the dough turns brown.', 'It creates carbon dioxide by itself.', 'It holds the escaping gas inside the dough.'],
     answer: 3,
@@ -181,7 +181,7 @@ export const MID_QUESTIONS = [
     lexile: 810,
     title: 'The Quiet Advantage of Boredom',
     passage:
-      'Whenever a spare minute appears, most people instinctively reach for a phone to fill the silence. Yet psychologists observe that brief stretches of unfocused daydreaming allow the brain to connect distant memories, often sparking solutions to problems that stubbornly resisted direct concentration earlier in the day.',
+      'Whenever a spare minute appears, most people reach for a phone to fill the silence. Yet psychologists note real value in brief stretches of unfocused daydreaming. Those quiet pauses let the brain connect distant memories. They often spark answers to problems that resisted direct focus earlier.',
     question: 'According to the passage, why can short moments of boredom be useful?',
     options: ['They give the mind space to form creative connections.', 'They help people memorize phone numbers faster.', 'They reduce the amount of sleep required at night.', 'They eliminate the need to learn new facts.'],
     answer: 0,
@@ -192,7 +192,7 @@ export const MID_QUESTIONS = [
     lexile: 825,
     title: 'Paper Money’s Odd Origin',
     passage:
-      'Centuries before Europe adopted printed banknotes, merchants in Tang and Song China grew weary of hauling heavy strings of copper coins across provinces. Instead, they deposited metal wealth with trusted shops in exchange for lightweight stamped receipts—early promises of value that eventually evolved into official currency.',
+      'Centuries before Europe printed banknotes, Chinese merchants grew tired of hauling heavy copper coins across provinces. Instead, they left metal wealth with trusted shops. In return, they received lightweight stamped receipts. Those early promises of value slowly evolved into official paper currency.',
     question: 'What practical problem inspired early paper receipts in China?',
     options: ['Metal coins rusted within a single week.', 'Carrying bulky coins over long distances was inconvenient.', 'Paper lasted longer than iron in heavy rain.', 'Travelers preferred collecting ink stamps as art.'],
     answer: 1,
@@ -203,7 +203,7 @@ export const MID_QUESTIONS = [
     lexile: 840,
     title: 'The Early Bench',
     passage:
-      'Every Tuesday before the neighborhood clinic opened, Mrs. Patel brought a stack of folded newspapers and straightened the chairs in the waiting room. When a new receptionist asked why she never signed up for an appointment, Mrs. Patel laughed softly. “People arrive anxious,” she said. “A neat room reminds them someone expects them.”',
+      'Every Tuesday before the clinic opened, Mrs. Patel brought folded newspapers and straightened chairs in the waiting room. When a new receptionist asked why she never booked an appointment, Mrs. Patel laughed softly. “People arrive anxious, and a neat room reminds them someone expects them.”',
     question: 'What motivates Mrs. Patel to visit the clinic every Tuesday?',
     options: ['She is hoping to get a shorter wait time for herself.', 'She is paid by the town to deliver newspapers.', 'She wants to make nervous patients feel welcomed.', 'She plans to apply for the receptionist position.'],
     answer: 2,
@@ -214,7 +214,7 @@ export const MID_QUESTIONS = [
     lexile: 855,
     title: 'When Wolves Return',
     passage:
-      'When wolves were reintroduced to Yellowstone Park, biologists tracked changes that stretched far beyond elk numbers. Because grazing herds avoided lingering in narrow river valleys, young willow and aspen trees recovered along the banks. Their roots slowed erosion and shaded cooler streams, benefiting beavers, birds, and trout alike.',
+      'Biologists tracked surprising changes after wolves returned to Yellowstone Park. Those shifts reached far beyond elk numbers. Grazing herds stopped lingering inside narrow river valleys. Young willow and aspen trees then recovered along the banks. Their roots slowed erosion and shaded cooler streams for beavers, birds, and trout.',
     question: 'What unexpected result followed the wolves’ return to the park?',
     options: ['Every elk permanently moved out of the forest.', 'River water grew noticeably warmer and shallower.', 'Aspen trees disappeared from the valley floors.', 'Riverside plants and several other species gradually thrived.'],
     answer: 3,
@@ -225,7 +225,7 @@ export const MID_QUESTIONS = [
     lexile: 870,
     title: 'Glass That Bends Light',
     passage:
-      'Fiber-optic cables transmit emails and video across oceans using strands of pure glass no thicker than a human hair. Rather than sending electricity down copper wires, transmitters fire rapid pulses of laser light that reflect endlessly off the glass’s inner wall, losing remarkably little strength over thousands of miles.',
+      'Fiber-optic cables carry emails and video across entire oceans. Each cable contains strands of pure glass no thicker than a hair. Instead of pushing electricity through copper, transmitters fire rapid laser pulses. Those pulses bounce along the glass’s inner wall. Remarkably little strength is lost over thousands of miles.',
     question: 'How do fiber-optic cables carry signals across long distances?',
     options: ['By bouncing pulses of light inside thin glass strands.', 'By pushing pressurized air through wide copper tubes.', 'By reflecting radio waves off floating icebergs.', 'By heating metal coils along the ocean surface.'],
     answer: 0,
@@ -236,7 +236,7 @@ export const MID_QUESTIONS = [
     lexile: 885,
     title: 'Heat Between the Buildings',
     passage:
-      'Because asphalt roads and concrete towers absorb far more sunlight than trees and grass, dense cities often stay several degrees warmer than nearby countryside after sunset. Urban planners try to soften this “heat island” effect by painting roofs pale colors, adding street trees, and creating small pocket parks that cool the air through evaporation.',
+      'Asphalt roads and concrete towers absorb far more sunlight than trees and grass. After sunset, dense cities therefore stay several degrees warmer than nearby countryside. Urban planners try to ease this “heat island” effect. They paint roofs pale colors, add street trees, and build pocket parks that cool air through evaporation.',
     question: 'Which approach directly reduces the heat island effect described in the text?',
     options: ['Replacing small parks with wide asphalt roads.', 'Planting more trees and brightening roof surfaces.', 'Turning off street lamps immediately after sunset.', 'Building taller concrete towers closer together.'],
     answer: 1,
@@ -247,7 +247,7 @@ export const MID_QUESTIONS = [
     lexile: 900,
     title: 'The Power of Spacing Practice',
     passage:
-      'Students cramming for an exam frequently feel confident right after rereading a chapter three times in one evening. However, cognitive experiments show that spacing shorter study sessions across several days forces the brain to retrieve information from memory repeatedly, producing far more durable recall weeks later.',
+      'Students cramming for an exam often reread a chapter three times in one evening. They usually feel confident right afterward. However, cognitive experiments reveal a better pattern: space shorter study sessions across several days. That forces the brain to pull ideas from memory repeatedly, yielding far stronger recall weeks later.',
     question: 'Why does spaced practice usually outperform cramming?',
     options: ['It allows students to skip difficult chapters completely.', 'It requires reading the textbook only once a year.', 'Repeatedly pulling knowledge from memory strengthens long-term retention.', 'It guarantees high scores without paying attention in class.'],
     answer: 2,
@@ -258,7 +258,7 @@ export const MID_QUESTIONS = [
     lexile: 915,
     title: 'Telling Time by the Ocean',
     passage:
-      'Coastal communities organize work differently from inland towns because tides shift roughly fifty minutes later each day. A harbor captain cannot simply memorize a fixed sunrise schedule; instead, crews check lunar tables carefully to time cargo departures for high water, when heavy ships clear hidden sandbars safely.',
+      'Coastal towns plan daily work differently from inland communities. Tides shift roughly fifty minutes later each day, so no fixed sunrise schedule lasts long. Harbor captains check lunar tables carefully before leaving dock. They time heavy cargo departures for high water, when ships clear hidden sandbars safely.',
     question: 'Why can’t harbor crews rely on the same fixed departure time every day?',
     options: ['Cargo prices change only at midnight.', 'Ocean winds blow strictly eastward every Friday.', 'Compasses stop pointing north after sunset.', 'High tide arrives later each day, shifting safe sailing windows.'],
     answer: 3,
@@ -269,7 +269,7 @@ export const MID_QUESTIONS = [
     lexile: 930,
     title: 'Shortcuts of the Eye',
     passage:
-      'Most optical illusions do not prove that human vision is broken; rather, they reveal how efficiently the brain guesses. Because processing every ray of light from scratch would be too slow, the brain relies on past experience—assuming, for instance, that shadows signal depth or that parallel tracks meet in the distance—even when a flat drawing tricks those assumptions.',
+      'Optical illusions do not prove that human vision is broken. Rather, they show how efficiently the brain makes educated guesses. Processing every single ray of light from scratch would be far too slow. Instead, the brain relies on past experience—like assuming shadows signal depth—even when flat drawings trick those shortcuts.',
     question: 'According to the author, what do optical illusions mainly show about the brain?',
     options: ['It uses helpful shortcuts that can occasionally misfire.', 'It ignores light until someone memorizes a drawing.', 'It functions poorly when viewing flat surfaces.', 'It works slower than a digital camera in dim light.'],
     answer: 0,
@@ -280,7 +280,7 @@ export const MID_QUESTIONS = [
     lexile: 945,
     title: 'The Unintended Benefit of Speed Bumps',
     passage:
-      'City engineers originally raised narrow ridges across residential streets simply to deter drivers from treating quiet blocks as shortcuts. Yet follow-up surveys revealed a surprising bonus: once traffic slowed below twenty miles per hour, more neighbors began walking dogs, chatting across fences, and letting children bike independently along the curb.',
+      'City engineers first raised narrow ridges across quiet residential streets to slow speeding drivers. They simply wanted to stop cars from using those blocks as shortcuts. Follow-up surveys soon uncovered an unexpected bonus. Once traffic dropped below twenty miles per hour, more neighbors walked dogs, chatted, and let children bike along the curb.',
     question: 'What secondary outcome did engineers observe after installing speed bumps?',
     options: ['Drivers abandoned cars for trains overnight.', 'Residents used the street more actively as a shared social space.', 'Noise levels doubled during late afternoons.', 'Local stores stopped receiving delivery vans.'],
     answer: 1,
@@ -291,7 +291,7 @@ export const MID_QUESTIONS = [
     lexile: 960,
     title: 'Reading the Ancient Carbon',
     passage:
-      'When glaciers form, falling snow traps tiny bubbles of ancient air inside compressed ice layers. Drilling deep cylindrical cores in Antarctica lets climatologists sample Earth’s atmosphere from hundreds of thousands of years ago, revealing how closely historical temperature swings tracked shifts in carbon dioxide levels.',
+      'As glaciers form, falling snow traps tiny bubbles of ancient air inside compressed ice layers. Climatologists drill deep cylindrical cores in Antarctica to study those pockets. The bubbles hold direct samples of Earth’s atmosphere from hundreds of thousands of years ago. They reveal how tightly past temperature swings tracked shifts in carbon dioxide.',
     question: 'Why are Antarctic ice cores so valuable to climate scientists?',
     options: ['They contain fossilized bones from tropical forests.', 'They predict exact rainfall for individual weekends.', 'They preserve direct samples of prehistoric air inside bubbles.', 'They produce clean electricity when melted rapidly.'],
     answer: 2,
@@ -302,7 +302,7 @@ export const MID_QUESTIONS = [
     lexile: 975,
     title: 'A Map That Distorts to Clarify',
     passage:
-      'Subway maps rarely draw railway lines to true geographic scale. If designers squeezed crowded downtown stations into their real proportions, riders could barely read intersecting transfers. By stretching the center and simplifying curves into clean angles, diagram makers intentionally trade geographic accuracy for instant legibility during a rushed commute.',
+      'Subway maps rarely draw railway lines to true geographic scale. Real proportions would cram crowded downtown stations together until transfers became unreadable. Instead, designers intentionally stretch the center and simplify winding curves into clean angles. Diagram makers trade geographic accuracy for instant legibility during a rushed daily commute.',
     question: 'Why do subway map designers sacrifice strict geographic accuracy?',
     options: ['To hide stations that are temporarily closed.', 'To make printed posters cheaper to laminate.', 'To discourage tourists from walking downtown.', 'To make routes and transfers faster for passengers to read.'],
     answer: 3,

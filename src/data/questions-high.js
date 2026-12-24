@@ -5,7 +5,7 @@ export const HIGH_QUESTIONS = [
     lexile: 990,
     title: 'Beyond Cheaper Books',
     passage:
-      'Historians often credit the fifteenth-century printing press with simply lowering the cost of books, yet its deeper consequence was standardization. Previously, a hand-copied manuscript varied slightly from one monastery to another, making scholars unsure whether they were debating the exact same text. Once identical editions circulated across Europe, disagreements could be pinpointed—and corrected—across generations.',
+      'Historians often credit the fifteenth-century printing press with lowering book costs, yet its deeper consequence was standardization. Previously, hand-copied manuscripts varied slightly between monasteries, leaving scholars unsure they debated identical wording. Once uniform editions circulated across Europe, disagreements could be pinpointed and corrected across generations.',
     question: 'Why did standardization matter so much to European scholars?',
     options: ['It let thinkers compare and refine the exact same version of a text.', 'It prevented monasteries from keeping old manuscripts.', 'It ensured books were printed only in a single language.', 'It removed the need for scholars to cite earlier authors.'],
     answer: 0,
@@ -16,7 +16,7 @@ export const HIGH_QUESTIONS = [
     lexile: 1005,
     title: 'Why Airports Feel Calm in Curves',
     passage:
-      'Architects designing modern passenger terminals increasingly favor sweeping curved ceilings and generous natural sightlines over windowless corridors. Beyond aesthetics, open visual cues reduce spatial anxiety: travelers who can immediately spot security lanes, boarding gates, and daylight outdoors navigate more steadily even when flights fall behind schedule.',
+      'Modern passenger terminals increasingly favor sweeping curved ceilings and generous natural sightlines over windowless corridors. Those open visual cues do more than elevate aesthetics. They noticeably reduce spatial anxiety for hurried travelers. Passengers who spot security lanes, gates, and daylight immediately navigate more steadily even during flight delays.',
     question: 'What practical purpose do curved ceilings and clear sightlines serve in terminals?',
     options: ['They eliminate the need for baggage security checks.', 'They help travelers orient themselves and feel less anxious.', 'They guarantee airplanes always depart on time.', 'They block all outside sunlight from reaching the floor.'],
     answer: 1,
@@ -27,7 +27,7 @@ export const HIGH_QUESTIONS = [
     lexile: 1020,
     title: 'The Economics of Quiet Cars',
     passage:
-      'When regional rail lines first designated silent carriages free of phone calls and loud speakers, ridership surveys showed high demand—yet not everyone stayed quiet voluntarily. Clear visual decals combined with gentle peer norms proved more effective than fines alone, illustrating how light institutional cues often sustain shared goods better than harsh enforcement.',
+      'When regional rail lines first designated silent carriages free of phone calls and loud speakers, surveys showed strong public demand. Still, not every passenger stayed quiet voluntarily in practice. Clear visual decals paired with gentle peer norms worked better than fines alone, showing how light cues sustain shared goods.',
     question: 'What helped silent train carriages actually stay quiet?',
     options: ['Removing all seats near the doors.', 'Cutting train speeds in half through cities.', 'Subtle signage reinforced by shared social expectations.', 'Stationing armed guards in every corridor.'],
     answer: 2,
@@ -38,7 +38,7 @@ export const HIGH_QUESTIONS = [
     lexile: 1035,
     title: 'Life Without Sunlight',
     passage:
-      'For decades, biologists assumed that nearly every ecosystem depended on sunlight reaching plants or algae. The discovery of deep-sea hydrothermal vents overturned that certainty. Along fissures thousands of meters beneath the ocean surface, specialized bacteria convert hydrogen sulfide from superheated mineral plumes into usable energy, anchoring entire communities of tube worms and pale crabs in perpetual darkness.',
+      'For decades, biologists assumed nearly every ecosystem depended on sunlight reaching plants or algae. The discovery of deep-sea hydrothermal vents overturned that certainty. Along fissures thousands of meters underwater, specialized bacteria convert hydrogen sulfide from superheated plumes into energy. They anchor entire communities of tube worms and pale crabs in perpetual darkness.',
     question: 'How did the discovery of hydrothermal vents change biological understanding?',
     options: ['It proved that sunlight can travel thousands of meters underwater.', 'It showed that deep-sea crabs survive without consuming any energy.', 'It demonstrated that mineral plumes destroy all nearby organisms.', 'It revealed that complex food webs can run on chemical energy instead of sunlight.'],
     answer: 3,
@@ -49,7 +49,7 @@ export const HIGH_QUESTIONS = [
     lexile: 1050,
     title: 'The Double Edge of Automation',
     passage:
-      'Modern autopilots execute routine cruising with extraordinary consistency, dramatically lowering fatigue on long-haul flights. Ironically, however, engineers worry that prolonged inactivity erodes pilots’ manual intuition. When a rare sensor anomaly forces humans back into immediate control, teams must diagnose unfamiliar chaos precisely after hours of passive monitoring.',
+      'Modern autopilots handle routine cruising with extraordinary consistency, dramatically lowering pilot fatigue on long-haul flights. Ironically, however, engineers worry that prolonged inactivity erodes manual flying intuition. When a rare sensor anomaly forces humans back into immediate control, teams must diagnose unfamiliar chaos after hours of passive monitoring.',
     question: 'What irony do engineers highlight about advanced autopilots?',
     options: ['Greater routine reliability can leave humans less sharp for rare emergencies.', 'Autopilots consume twice as much fuel as human pilots.', 'Passengers refuse to board planes equipped with digital displays.', 'Manual flying is banned entirely during clear weather.'],
     answer: 0,
@@ -60,7 +60,7 @@ export const HIGH_QUESTIONS = [
     lexile: 1065,
     title: 'Seed Vaults Against Uncertainty',
     passage:
-      'Tucked inside frozen rock on a remote Arctic island, global seed banks preserve millions of crop varieties drawn from every continent. Critics occasionally question the expense of safeguarding obscure grains no supermarket stocks today. Yet plant breeders counter that forgotten landraces often carry rare resistance genes essential whenever warming climates introduce unfamiliar pests.',
+      'Tucked inside frozen rock on a remote Arctic island, global seed banks preserve millions of crop varieties from every continent. Critics occasionally question the cost of safeguarding obscure grains absent from modern supermarkets. Plant breeders offer a strong counterargument. Forgotten landraces often hold rare resistance genes needed when warming climates bring unfamiliar pests.',
     question: 'Why do plant breeders defend storing little-known crop varieties?',
     options: ['They taste sweeter than every modern supermarket hybrid.', 'They preserve genetic traits that could protect future harvests.', 'They grow faster inside dark arctic tunnels.', 'They are required by airlines as ballast weight.'],
     answer: 1,
@@ -71,7 +71,7 @@ export const HIGH_QUESTIONS = [
     lexile: 1080,
     title: 'Why Good News Travels Slowly',
     passage:
-      'Long-term global improvements—such as falling infant mortality or rising literacy—rarely command front-page urgency because they unfold gradually across decades. By contrast, sudden crises erupt with crisp timelines, vivid footage, and unmistakable villains. As a result, attentive news consumers can paradoxically develop a bleak picture of trends that are quietly improving.',
+      'Long-term global improvements—such as falling infant mortality or rising literacy—rarely command front-page urgency. They unfold gradually across decades rather than overnight. Sudden crises erupt with crisp timelines, vivid footage, and unmistakable villains. As a result, attentive news readers can paradoxically form a bleak view of trends that are quietly improving.',
     question: 'Why can well-informed readers underestimate gradual long-term progress?',
     options: ['Historical statistics are legally kept confidential.', 'Literacy rates have no connection to human welfare.', 'Slow positive shifts draw far less coverage than sudden crises.', 'Modern newspapers publish only fictional stories.'],
     answer: 2,
@@ -82,7 +82,7 @@ export const HIGH_QUESTIONS = [
     lexile: 1095,
     title: 'Borrowing From Biology',
     passage:
-      'When engineers redesigned Japan’s high-speed bullet train to eliminate sonic booms upon exiting tunnels, they turned to an unlikely model: the diving kingfisher. Because the bird’s tapered beak slices cleanly from thin air into dense water with scarcely a splash, reshaping the locomotive’s nose along similar lines dampened air pressure waves while cutting energy demand.',
+      'When engineers redesigned Japan’s bullet train to stop sonic booms leaving tunnels, they copied an unlikely model: the diving kingfisher. Its tapered beak slices cleanly from thin air into dense water with scarcely a splash. Reshaping the locomotive’s nose along similar curves dampened pressure waves and cut energy demand.',
     question: 'What feature of the kingfisher inspired the redesigned train nose?',
     options: ['Its bright blue wing feathers.', 'Its loud warning call near rivers.', 'Its habit of flying strictly backwards.', 'Its streamlined beak entering water cleanly without a splash.'],
     answer: 3,
@@ -93,7 +93,7 @@ export const HIGH_QUESTIONS = [
     lexile: 1110,
     title: 'The Weight of Too Many Options',
     passage:
-      'Common sense suggests that expanding a consumer’s choices always increases satisfaction. Yet behavioral experiments repeatedly uncover a reversal: shoppers faced with twenty-four flavors of jam stopped to sample more varieties than those shown six, yet far fewer actually bought a jar. When every alternative demands comparison, the fear of choosing imperfectly often translates into choosing nothing at all.',
+      'Common sense suggests that expanding consumer choices always increases satisfaction, yet behavioral experiments repeatedly reveal a reversal. Shoppers shown twenty-four jam flavors sampled more varieties than those shown six, yet far fewer actually bought a jar. When every option demands comparison, fear of imperfect selection often yields choosing nothing.',
     question: 'What explains why fewer shoppers bought jam from the larger display?',
     options: ['Comparing so many choices heightened hesitation and regret aversion.', 'The larger display contained lower-quality fruit flavors.', 'Shoppers were not allowed to sample from the bigger table.', 'People naturally prefer spending more time browsing than buying.'],
     answer: 0,
@@ -115,7 +115,7 @@ export const HIGH_QUESTIONS = [
     lexile: 1140,
     title: 'When Forecasts Alter Behavior',
     passage:
-      'Unlike predictions of planetary orbits, economic and social forecasts can interfere with the very outcomes they attempt to describe. A credible warning of a severe shortage often triggers panic buying that brings the shortage forward; conversely, announcing an impending traffic jam prompts commuters to reroute, inadvertently sparing the highway from gridlock.',
+      'Unlike predictions of planetary orbits, economic and social forecasts can interfere with the outcomes they attempt to describe. A credible warning of a severe shortage often triggers panic buying that pulls the shortage forward. Conversely, announcing an impending traffic jam prompts commuters to reroute, sparing the highway from gridlock.',
     question: 'How do social forecasts differ fundamentally from astronomical predictions?',
     options: ['Planetary orbits respond nervously to newspaper headlines.', 'Traffic engineers refuse to share live highway cameras.', 'Human reactions to a forecast can reshape the outcome itself.', 'Economic models rely strictly on telescope readings.'],
     answer: 2,
@@ -137,7 +137,7 @@ export const HIGH_QUESTIONS = [
     lexile: 1170,
     title: 'The Myth of Effortless Memory',
     passage:
-      'Skilled musicians and chess grandmasters rarely possess superhuman storage capacity for random noise; rather, they compress complex scenes into meaningful chunks rooted in deep pattern knowledge. When chess positions are arranged legally, masters reconstruct the board almost effortlessly—yet when identical pieces are scattered nonsensically, their advantage collapses near that of novices.',
+      'Skilled musicians and chess grandmasters rarely possess superhuman storage capacity for random noise. Instead, they compress complex scenes into meaningful chunks rooted in deep pattern knowledge. When chess positions are arranged legally, masters reconstruct the board effortlessly, whereas scattered nonsense erases their advantage over novices.',
     question: 'What does the random-board experiment reveal about expert memory?',
     options: ['It depends on recognizing structured patterns rather than raw memorization.', 'Novices consistently beat masters at tournament chess.', 'Chess masters forget the rules when playing quickly.', 'Visual memory improves only after stopping all practice.'],
     answer: 0,
@@ -148,7 +148,7 @@ export const HIGH_QUESTIONS = [
     lexile: 1185,
     title: 'Noise Beneath the Waves',
     passage:
-      'Because light dissipates quickly underwater while sound travels swiftly for miles, marine mammals rely on acoustic clarity to locate food, coordinate pods, and raise calves. Rising commercial shipping lanes have introduced a persistent low-frequency hum across once-quiet basins, effectively shrinking the conversational range of whales in ways rarely captured by purely visual ocean surveys.',
+      'Because light fades quickly underwater while sound carries for miles, marine mammals rely on acoustic clarity to feed and raise calves. Rising commercial shipping lanes have spread a persistent low-frequency hum across once-quiet basins. That drone effectively shrinks whales’ conversational range in ways visual surveys rarely capture.',
     question: 'Why does commercial ship noise pose an acute challenge to whales?',
     options: ['It freezes the surface water above major shipping lanes.', 'It masks acoustic signals essential for communication and hunting.', 'It blinds marine mammals by flooding deep trenches with light.', 'It prevents fish from swimming below ten meters.'],
     answer: 1,
@@ -159,7 +159,7 @@ export const HIGH_QUESTIONS = [
     lexile: 1200,
     title: 'The Fragility of Single Metrics',
     passage:
-      'Organizations adopt numerical targets to foster accountability, yet once a single indicator becomes the sole basis for reward, people inevitably optimize for the metric itself rather than its underlying goal. Hospitals penalized solely for emergency wait times may admit patients prematurely into corridors, demonstrating how measuring a complex mission too narrowly can distort real performance.',
+      'Organizations adopt numerical targets to foster clear accountability, yet once one indicator becomes the sole basis for reward, people optimize for the number itself. Hospitals penalized solely for emergency wait times may admit patients prematurely into corridors. Measuring a complex mission too narrowly can distort real performance.',
     question: 'What risk arises when institutions tie rewards to a single narrow metric?',
     options: ['Employees lose all ability to read basic spreadsheets.', 'Patients immediately stop visiting emergency departments.', 'Staff may game the number in ways that undermine the real objective.', 'Numerical indicators automatically improve service quality.'],
     answer: 2,

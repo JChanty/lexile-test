@@ -5,7 +5,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 150,
     title: "Lina's Green Hat",
     passage:
-      'Lina has a small green hat. She wears the hat in the sun. It keeps her eyes cool. Lina likes her green hat.',
+      'Lina has a small green hat. She wears it in the sun. It keeps her eyes cool. She likes her hat.',
     question: 'When does Lina wear the hat?',
     options: ['At night in bed', 'In the sun', 'In the tub', 'Under a desk'],
     answer: 1,
@@ -16,7 +16,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 165,
     title: 'The Little Frog',
     passage:
-      'A little frog sits on a wide leaf. A fly lands near the frog. The frog jumps up and catches it fast.',
+      'A frog sits on a leaf. A fly lands near it. The frog jumps up. It catches the fly fast.',
     question: 'What does the frog catch?',
     options: ['A red ball', 'A toy boat', 'A fly', 'A leaf'],
     answer: 2,
@@ -27,7 +27,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 180,
     title: 'Warm Soup',
     passage:
-      'It is cold outside today. Dad makes a pot of warm soup. It has peas and carrots in it. We eat it with bread.',
+      'It is cold outside. Dad makes warm soup. It has peas and carrots. We eat it with bread.',
     question: 'What do they eat with the soup?',
     options: ['Rice', 'Cake', 'Fish', 'Bread'],
     answer: 3,
@@ -38,7 +38,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 195,
     title: 'Three Tiny Ants',
     passage:
-      'Three tiny ants walk in a neat line. One ant finds a sweet crumb. All three ants carry it back to their hill.',
+      'Three ants walk in a line. One finds a sweet crumb. All three lift it up. They carry it home.',
     question: 'How many ants carry the crumb?',
     options: ['Three', 'Two', 'One', 'Four'],
     answer: 0,
@@ -49,7 +49,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 210,
     title: 'The Toy Train',
     passage:
-      'Noah plays with his wooden train after school. He builds a round track on the floor. The blue engine pulls two yellow cars slowly around the rug.',
+      'Noah plays with his train. He builds a round track. A blue engine goes first. It pulls two yellow cars. They roll on the rug.',
     question: 'What color are the two cars behind the engine?',
     options: ['Green', 'Red', 'Yellow', 'White'],
     answer: 2,
@@ -60,7 +60,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 225,
     title: 'A Sunny Picnic',
     passage:
-      'Ella and her brother laid a plaid blanket under a big oak tree. They brought ham sandwiches and juicy pears. After lunch, they lay back and watched soft white clouds drift by.',
+      'Ella sat under a big oak tree. Her brother sat there too. They spread a blanket down. They ate ham and pears. Soft white clouds passed by.',
     question: 'Where did Ella and her brother sit to eat?',
     options: ['Inside the kitchen', 'Next to a bus stop', 'On a wooden bridge', 'Under an oak tree'],
     answer: 3,
@@ -71,7 +71,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 240,
     title: 'The Missing Sock',
     passage:
-      'Theo looked under his bed for his striped sock. Then he checked the laundry basket and shook his jeans. At last, his dog trotted in carrying the sock gently in its mouth.',
+      'Theo lost his striped sock. He looked under his bed. He checked the basket too. He shook his jeans. At last his dog walked in. It held the sock gently.',
     question: 'Who brought the missing sock back to Theo?',
     options: ['His dog', 'His sister', 'His teacher', 'His neighbor'],
     answer: 0,
@@ -82,7 +82,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 255,
     title: 'Watering the Roses',
     passage:
-      'Grandpa fills a red watering can from the garden tap every morning. He gives each rose bush a slow drink while the air is still cool. By noon, bright petals open wide.',
+      'Grandpa fills his red can. He uses the garden tap. Every morning he waters roses. The air is still cool. By noon, bright petals open wide.',
     question: 'When does Grandpa water the rose bushes?',
     options: ['Late at night', 'In the morning', 'During a storm', 'Right after dinner'],
     answer: 1,
@@ -93,7 +93,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 270,
     title: 'The New Bike Bell',
     passage:
-      'Ruby saved her pocket money to buy a shiny silver bell for her bike. Whenever she rode down the path near the lake, she rang the bell twice so walkers could step aside safely.',
+      'Ruby saved her coins. She bought a silver bike bell. She rode near the lake. She rang the bell twice. Then walkers stepped aside safely.',
     question: 'Why did Ruby ring her bell on the path?',
     options: ['To call her cat home', 'To tell birds to sing', 'To buy fresh fruit', 'To warn people walking nearby'],
     answer: 3,
@@ -104,7 +104,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 285,
     title: 'Drawing the Moon',
     passage:
-      'Before going to sleep, Ken peeked between his curtains at the night sky. The moon looked like a thin white banana tonight. He grabbed his notebook and drew its curved shape before forgetting.',
+      'Ken peeked out at the night sky. The moon looked like a white banana. Ken grabbed his notebook fast. He drew its curved shape. He did not want to forget it.',
     question: 'Why did Ken draw the moon right away?',
     options: ['So he would remember how it looked', 'Because his teacher hid his lamp', 'To make a map of his street', 'To show his dog a new trick'],
     answer: 0,
@@ -115,7 +115,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 300,
     title: 'Making Berry Toast',
     passage:
-      'For Sunday breakfast, Aria toasted two slices of wheat bread until they turned golden. Next, she spread smooth cream cheese across each slice and placed fresh blueberries on top.',
+      'Aria made Sunday breakfast. She toasted two slices of bread. They turned golden and warm. Next she spread smooth cream cheese. Last she put blueberries on top.',
     question: 'What did Aria put on the toast right before the blueberries?',
     options: ['Warm butter', 'Cream cheese', 'Strawberry jam', 'Honey and nuts'],
     answer: 1,
@@ -126,7 +126,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 315,
     title: 'The Tall Sunflower',
     passage:
-      'All summer, Jonah watered a tiny plant beside the porch steps. Each week its thick green stem stretched a little higher. By August, its bright yellow head rose taller than Jonah’s shoulders.',
+      'Jonah watered a tiny plant all summer. It grew beside the porch steps. Each week its stem got taller. By August, it bloomed bright yellow. It rose taller than Jonah’s shoulders.',
     question: 'How did the sunflower change over the summer?',
     options: ['It turned completely blue.', 'It stopped growing in June.', 'It grew taller than Jonah’s shoulders.', 'It moved behind the porch.'],
     answer: 2,
@@ -137,7 +137,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 330,
     title: 'The Quiet Elevator',
     passage:
-      'When the lights blinked once in the old apartment building, the elevator hummed to a gentle stop. Mrs. Gomez pressed the alarm button calmly and told the boy beside her a funny joke until the doors opened two minutes later.',
+      'Lights blinked in the old building. The elevator slowed to a stop. Mrs. Gomez pressed the alarm button. She stayed very calm. She told the boy a funny joke. Two minutes later, the doors opened.',
     question: 'Why did Mrs. Gomez tell a funny joke?',
     options: ['She wanted to play music loudly.', 'She hoped to keep the boy calm while waiting.', 'She forgot which floor she lived on.', 'She needed to wake up the driver.'],
     answer: 1,
@@ -148,7 +148,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 345,
     title: 'Swapping Comic Books',
     passage:
-      'Omar had already read every comic book on his shelf twice. Instead of asking his parents to buy more, he traded three space stories with his friend Leo for three funny animal books.',
+      'Omar read all his comic books twice. He wanted some new stories. He did not ask to buy more. Instead, he called his friend Leo. They traded three space books for three animal books.',
     question: 'How did Omar get new stories to read?',
     options: ['He wrote them himself at school.', 'He borrowed them from a shopkeeper.', 'He traded books with his friend.', 'He found them in the park.'],
     answer: 2,
@@ -159,7 +159,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 360,
     title: 'How Ducklings Follow',
     passage:
-      'Right after hatching, baby ducklings stick closely to the first moving creature they see, which is normally their mother. Following her across ponds and tall grass keeps them safe from hungry foxes and hawks.',
+      'Baby ducklings hatch from warm eggs. They watch the first moving thing. Usually that is their mother. They stick close to her everywhere. She leads them across ponds and grass. This keeps them safe from foxes and hawks.',
     question: 'Why do ducklings stay close to their mother?',
     options: ['To teach her how to swim', 'To find shiny pebbles in mud', 'To learn how to fly at night', 'To stay safe from predators'],
     answer: 3,
@@ -170,7 +170,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 375,
     title: 'The Clay Bowl',
     passage:
-      'In art class, Priya shaped a lump of wet brown clay into a small crooked bowl. She painted tiny blue stars along the rim after it dried in the warm kiln. Her dad now uses it on his desk to hold paperclips.',
+      'Priya used wet clay in art class. She shaped a small crooked bowl. It dried inside a warm kiln. Next, she painted tiny blue stars along the rim. Now her dad keeps paperclips inside it.',
     question: 'What happens to the clay bowl after it dries in the kiln?',
     options: ['Priya paints blue stars around its edge.', 'It melts into a pile of dust.', 'Her teacher throws it in the bin.', 'Priya fills it with garden soil.'],
     answer: 0,
@@ -181,7 +181,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 390,
     title: 'First Day at the Pool',
     passage:
-      'At first, Marco kept both hands locked onto the cold edge of the swimming pool. His coach knelt nearby and showed him how to blow gentle bubbles under the surface. By the end of the lesson, Marco kicked all the way to the ladder with a wide grin.',
+      'At first, Marco held onto the pool edge. The water felt cool and deep. His coach knelt right beside him. She showed him how to blow bubbles. Soon Marco let go. He kicked all the way to the ladder and grinned.',
     question: 'What shows that Marco grew braver during the lesson?',
     options: ['He stayed on the bench watching others.', 'He refused to wear his goggles.', 'He let go and kicked toward the ladder.', 'He asked his coach to empty the pool.'],
     answer: 2,
@@ -192,7 +192,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 405,
     title: 'The Wind Chime',
     passage:
-      'Aunt June hung a row of hollow bamboo tubes outside the back door. Whenever an evening breeze rolled across the yard, the tubes bumped softly together and filled the porch with wooden notes.',
+      'Aunt June hung bamboo tubes outside. They hung by the back door. Each tube was hollow inside. At dusk, a breeze crossed the yard. It pushed the tubes together. Soft wooden notes filled the porch.',
     question: 'What caused the bamboo tubes to make music?',
     options: ['Sunlight warming the porch roof', 'Raindrops bouncing off the window', 'A bird tapping on the door', 'A light wind pushing them together'],
     answer: 3,
@@ -203,7 +203,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 420,
     title: 'Checking the Weather App',
     passage:
-      'Before leaving for soccer practice, Clara glanced at the morning forecast. Dark rain clouds were expected by four o’clock. She packed a dry towel and an extra pair of socks in her bag just in case the field turned soggy.',
+      'Clara had soccer practice after school. She checked the morning forecast first. Dark rain clouds were coming by four. She packed a dry towel in her bag. She added extra socks too, in case the field turned soggy.',
     question: 'Why did Clara pack extra socks?',
     options: ['She expected rain to soak the field during practice.', 'She planned to visit her grandmother after dinner.', 'Her shoes had broken the previous weekend.', 'She wanted to lend socks to her coach.'],
     answer: 0,
@@ -214,7 +214,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 435,
     title: 'Saving Old Buttons',
     passage:
-      'Instead of tossing out a torn shirt right away, Mateo’s grandmother snipped off every pearl button and dropped it into a glass jar. Months later, when a button snapped off Mateo’s winter coat, she found an exact match in seconds.',
+      'Mateo’s old shirt had a big tear. His grandmother did not throw it all out. First, she snipped off every pearl button. She dropped them in a glass jar. Months later, a button fell off Mateo’s coat. She found a match in seconds.',
     question: 'What lesson does Mateo’s grandmother demonstrate?',
     options: ['New coats never need any repairs.', 'Reusing small items can save trouble later.', 'Glass jars belong only in the kitchen.', 'Torn shirts should be buried outside.'],
     answer: 1,
@@ -225,7 +225,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 450,
     title: 'A Nest on the Traffic Light',
     passage:
-      'A pair of robins chose a surprising home on a quiet corner: the flat shelf behind a yellow traffic light. Drivers waiting at the red signal sometimes spotted dry twigs poking out, and the city workers waited until the chicks flew off before cleaning the pole.',
+      'Two robins built a nest on a corner. It sat behind a yellow traffic light. Drivers waiting at red lights saw twigs sticking out. City workers saw the chicks inside. They waited to clean the pole until the baby birds flew off.',
     question: 'Why did city workers delay cleaning the traffic light pole?',
     options: ['They ran out of yellow paint.', 'The road was closed for winter snow.', 'They lost the tall ladder in a storm.', 'They wanted to protect the baby birds until they left.'],
     answer: 3,
@@ -236,7 +236,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 465,
     title: 'Why Owls Fly Quietly',
     passage:
-      'Unlike pigeons that flap loudly when taking off, most owls glide through dark woods almost in silence. Soft fringes along the edges of their wing feathers break up rushing air, allowing owls to listen closely for tiny mice rustling under dry leaves.',
+      'Pigeons flap loudly when they take off. Most owls are very different. They glide through dark woods almost silently. Soft fringes line the edges of their wings. These edges break up rushing air. That lets owls hear mice under dry leaves.',
     question: 'How do soft feather edges help owls while hunting?',
     options: ['They hush wing noise so owls can hear prey better.', 'They turn dark feathers bright white at night.', 'They keep heavy raindrops off the owl’s beak.', 'They let owls swim swiftly beneath icy lakes.'],
     answer: 0,
@@ -247,7 +247,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 480,
     title: 'The Sticky Zippers',
     passage:
-      'Sam struggled to tug up the metal zipper on his school jacket every chilly morning. His older brother rubbed the tip of a regular pencil gently across the tiny teeth. Because graphite feels slippery, the zipper suddenly slid smoothly from bottom to top.',
+      'Sam’s jacket zipper got stuck each morning. It was hard to tug it up. His brother grabbed a regular pencil. He rubbed the tip along the metal teeth. Graphite inside the tip feels slippery. Suddenly, the zipper slid smoothly to the top.',
     question: 'Why did rubbing a pencil help fix the stuck zipper?',
     options: ['Wood shavings glued the cloth together.', 'Graphite reduced friction along the metal teeth.', 'Pencil paint warmed up the cold jacket.', 'Metal teeth melted when touched by lead.'],
     answer: 1,
@@ -258,7 +258,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 495,
     title: 'The Neighborhood Seed Box',
     passage:
-      'Beside the park gate stands a small painted box filled with paper packets of flower and herb seeds. Anyone may take a packet home to plant, and neighbors drop off extra seeds they gather at summer’s end so the box stays full for spring.',
+      'A small painted box stands by the park gate. Inside are paper packets of flower seeds. Any neighbor may take a packet to plant. At summer’s end, people drop off extra seeds. That keeps the box full for next spring.',
     question: 'How does the neighborhood seed box stay stocked year after year?',
     options: ['A grocery store mails fresh boxes every Monday.', 'Park rangers lock the box from March to August.', 'Residents share leftover seeds they collect in late summer.', 'Children pay five dollars for each paper packet.'],
     answer: 2,
@@ -269,7 +269,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 510,
     title: 'Sorting the Shell Collection',
     passage:
-      'After returning from the seaside, Iris spread forty shells across the dining table. At first she arranged them from smallest to largest, yet her sister suggested grouping them by shape instead. Soon Iris spotted three striped spirals she had never noticed before.',
+      'Iris brought forty shells home from the beach. She spread them on the dining table. First she lined them up by size. Then her sister suggested sorting by shape. Right away, Iris noticed three striped spirals. She had missed them before.',
     question: 'What did Iris discover when she grouped her shells by shape?',
     options: ['Half of her shells were made of plastic.', 'Three patterned spiral shells stood out clearly.', 'The biggest shell was missing a piece.', 'Every shell came from the same river.'],
     answer: 1,
@@ -280,7 +280,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 525,
     title: 'Pencils Without Lead',
     passage:
-      'Many people call the dark stick inside a wooden pencil “lead,” even though real lead has not been used inside pencils for centuries. Instead, factories bake a smooth blend of graphite and clay, adjusting the mix to make lines darker or harder for different artists.',
+      'People often call pencil cores “lead.” Yet real lead is not used inside them. Factories stopped using it centuries ago. Instead, they mix smooth graphite and clay. Changing the mix makes marks darker or harder for artists.',
     question: 'What do pencil makers actually combine inside modern pencils?',
     options: ['Melted glass and chalk', 'Soft rubber and copper wire', 'Graphite and clay', 'Real lead and charcoal oil'],
     answer: 2,
@@ -291,7 +291,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 540,
     title: 'The Library Book Drop',
     passage:
-      'Because Hannah’s family arrived back in town after the library doors had locked on Sunday evening, she slipped her borrowed mystery novel through the silver slot beside the steps. Inside the wall, a padded chute slowed the book down so it landed softly in a rolling cart.',
+      'Hannah returned home after the library locked on Sunday. She slipped her mystery book through a silver wall slot. Inside the wall sits a padded chute. It slows every book down softly. Then each book lands safely in a rolling cart.',
     question: 'How does the library keep returned books from getting damaged?',
     options: ['A clerk waits outside all night with a basket.', 'Readers must leave books beside the front bench.', 'Rainproof plastic bags seal every novel automatically.', 'A padded chute cushions the book’s fall into a cart.'],
     answer: 3,
@@ -302,7 +302,7 @@ export const LOW_QUESTIONS_B = [
     lexile: 555,
     title: 'Crossing the Rope Bridge',
     passage:
-      'On the forest trail, a narrow rope bridge swayed slightly above a shallow brook. Ben paused at the edge, unsure about the wobble, until his dad explained that holding both ropes steady and looking ahead—rather than down at moving water—keeps balance much easier.',
+      'A narrow rope bridge crossed a shallow brook. It swayed slightly on the forest trail. Ben paused at the edge, unsure about the wobble. His dad gave him simple advice. Hold both ropes steady and look ahead, not down at the water.',
     question: 'What advice helped Ben cross the swaying bridge comfortably?',
     options: ['Hold the side ropes and focus his gaze forward.', 'Sprint across as fast as possible with closed eyes.', 'Stare straight down at the rushing brook below.', 'Jump onto the middle planks from the rocky bank.'],
     answer: 0,

@@ -5,7 +5,7 @@ export const HIGH_QUESTIONS_B = [
     lexile: 990,
     title: 'Why Libraries Lend More Than Books',
     passage:
-      'Public libraries still lend millions of printed novels each year, yet civic researchers note that their deepest modern contribution is spatial equity. Unlike cafés or coworking lounges that require a purchase to linger, libraries offer quiet climate-controlled desks, reliable internet, and shared resources equally to students, job seekers, and retirees alike.',
+      'Public libraries still lend millions of printed novels each year. Civic researchers note that their deepest modern contribution is spatial equity. Unlike cafés or coworking lounges, libraries require no purchase to linger inside. They offer quiet climate-controlled desks, reliable internet, and shared resources equally to students, job seekers, and retirees alike.',
     question: 'What distinguishes public libraries from commercial cafés according to the passage?',
     options: ['They charge higher fees for borrowing reference books.', 'They provide welcoming shared workspace without requiring payment.', 'They remain open exclusively for university professors.', 'They replace all printed books with television screens.'],
     answer: 1,
@@ -16,7 +16,7 @@ export const HIGH_QUESTIONS_B = [
     lexile: 1005,
     title: 'The Hidden Math of Escalators',
     passage:
-      'For decades, transit systems urged riders to stand on the right side of escalators so brisk commuters could climb past on the left. Surprisingly, field trials in crowded stations revealed that having everyone stand two abreast actually moved more total passengers per minute, because uneven empty gaps along the walking lane wasted scarce step capacity.',
+      'For decades, transit systems urged riders to stand on the right side of escalators so brisk commuters could climb past on the left. Surprisingly, field trials in crowded stations overturned that habit. Having everyone stand two abreast moved more passengers per minute because uneven walking gaps wasted scarce step capacity.',
     question: 'Why did standing side by side sometimes increase total escalator flow?',
     options: ['Walking passengers slowed down the metal motor.', 'People refused to ride escalators during morning rush hour.', 'Filling both sides eliminated wasted gaps between walkers.', 'Standing on the left made stair steps physically wider.'],
     answer: 2,
@@ -27,7 +27,7 @@ export const HIGH_QUESTIONS_B = [
     lexile: 1020,
     title: 'Why Museums Keep Doors Cool',
     passage:
-      'Visitors strolling through historic galleries occasionally shiver beneath gentle air conditioning even on pleasant autumn afternoons. Curators are not prioritizing dramatic chill for its own sake; stable temperature and narrow humidity bands prevent wooden panels, canvases, and parchment fibers from repeatedly expanding and contracting until brittle paint flakes away.',
+      'Visitors strolling through historic galleries sometimes shiver beneath gentle air conditioning even in autumn. Curators are not chasing dramatic chill for its own sake. Stable temperature and narrow humidity bands protect fragile collections. Without them, wooden panels, canvases, and parchment fibers repeatedly expand and contract until brittle paint flakes away.',
     question: 'Why do museum galleries maintain tightly controlled temperature and humidity?',
     options: ['To keep cafeteria beverages chilled without refrigerators.', 'To encourage visitors to exit exhibits more quickly.', 'To make marble statues appear significantly brighter.', 'To stop fragile materials from warping and cracking over time.'],
     answer: 3,
@@ -38,7 +38,7 @@ export const HIGH_QUESTIONS_B = [
     lexile: 1035,
     title: 'The Paradox of Clear Glass Towers',
     passage:
-      'Floor-to-ceiling glass walls dominate contemporary skylines because developers equate transparency with openness and prestige. Yet sustainability analysts point out that vast transparent facades trap intense solar heat in summer and hemorrhage warmth in winter, forcing mechanical cooling systems to labor nonstop behind a surface marketed as effortlessly airy.',
+      'Floor-to-ceiling glass walls dominate contemporary skylines because developers equate transparent facades with openness and prestige. Sustainability analysts point to a costly trade-off behind that sleek appearance. Vast glass walls trap solar heat in summer and lose warmth in winter, forcing mechanical cooling systems to labor nonstop.',
     question: 'What environmental drawback do analysts identify in glass-walled skyscrapers?',
     options: ['They demand heavy energy use to offset poor thermal insulation.', 'They block all natural daylight from reaching office desks.', 'They collapse more easily than wooden sheds in light rain.', 'They prevent architects from designing rectangular floors.'],
     answer: 0,
@@ -49,7 +49,7 @@ export const HIGH_QUESTIONS_B = [
     lexile: 1050,
     title: 'Forgotten Pioneers of Weather Maps',
     passage:
-      'Before telegraph lines connected distant ports, meteorologists could inspect storm patterns only weeks afterward by mailing handwritten ship logs to central archives. Once observers began wiring barometric readings simultaneously every morning, analysts could trace moving fronts across continents in real time—transforming forecasting from historical reconstruction into public warning.',
+      'Before telegraph lines connected distant ports, meteorologists inspected storm patterns weeks after they passed. They relied on handwritten ship logs mailed to central archives. Once observers began wiring barometric readings simultaneously each morning, everything shifted. Analysts traced moving fronts across continents in real time, turning historical reconstruction into public warning.',
     question: 'How did the telegraph fundamentally change weather forecasting?',
     options: ['It allowed scientists to stop storms from entering harbors.', 'It enabled real-time tracking of atmospheric pressure across regions.', 'It replaced ships entirely with underwater submarines.', 'It eliminated the need for barometers or written logs.'],
     answer: 1,
@@ -60,7 +60,7 @@ export const HIGH_QUESTIONS_B = [
     lexile: 1065,
     title: 'The Quiet Genius of Cardboard',
     passage:
-      'Corrugated cardboard looks ordinary, yet its internal fluted wave borrows directly from structural engineering. Sandwiching zigzag arches between two flat liners grants remarkably high stiffness relative to weight—protecting fragile electronics across ocean voyages while remaining inexpensive, recyclable, and easily folded flat for storage before use.',
+      'Corrugated cardboard looks ordinary, yet its fluted inner wave borrows directly from structural engineering. Sandwiching zigzag arches between two flat liners produces impressive stiffness relative to weight. That geometry protects fragile electronics across ocean voyages while staying inexpensive, recyclable, and easy to fold flat before use.',
     question: 'Why is the wavy middle layer inside corrugated cardboard so effective?',
     options: ['It absorbs spilled water without losing any strength.', 'It reflects radar waves away from cargo ships.', 'It provides high rigidity while adding very little weight.', 'It prevents cardboard sheets from ever being recycled.'],
     answer: 2,
@@ -71,7 +71,7 @@ export const HIGH_QUESTIONS_B = [
     lexile: 1080,
     title: 'When Silence Enhances Conversation',
     passage:
-      'In fast-paced meetings, conversational pauses often trigger discomfort, prompting speakers to rush in with filler phrases before teammates finish thinking. Cross-cultural communication scholars observe that brief intentional silence serves a constructive function: it signals attentive respect and invites quieter participants with complex reservations to contribute thoughtfully.',
+      'In fast-paced meetings, conversational pauses often trigger discomfort, prompting speakers to rush in with filler phrases before teammates finish thinking. Cross-cultural communication scholars highlight a constructive role for brief intentional silence. It signals attentive respect and gives quieter participants room to share nuanced reservations thoughtfully.',
     question: 'What constructive role can brief pauses play during group discussions?',
     options: ['They force leaders to end every meeting ten minutes early.', 'They prove that listeners stopped paying attention.', 'They guarantee unanimous votes without reading proposals.', 'They give reflective speakers room to share nuanced views.'],
     answer: 3,
@@ -82,7 +82,7 @@ export const HIGH_QUESTIONS_B = [
     lexile: 1095,
     title: 'Why Ancient Concrete Outlasts Modern Walls',
     passage:
-      'Harbor breakwaters poured by Roman engineers two millennia ago still endure pounding Mediterranean surf, whereas many modern steel-reinforced piers crumble within decades. Geochemists discovered that volcanic ash mixed with seawater fostered interlocking mineral crystals inside Roman mortar, while contemporary salt corrosion causes embedded steel rods to rust, swell, and crack concrete from within.',
+      'Harbor breakwaters poured by Roman engineers two millennia ago still endure pounding Mediterranean surf. Many modern steel-reinforced piers, by contrast, crumble within decades. Geochemists trace Roman durability to volcanic ash mixed with seawater. That blend formed interlocking mineral crystals, whereas modern salt corrosion swells embedded steel rods and cracks concrete from within.',
     question: 'What difference helps explain the remarkable durability of Roman sea concrete?',
     options: ['Volcanic ash chemistry formed stabilizing crystals without rusting steel.', 'Roman harbors never encountered salt water or winter waves.', 'Modern engineers refuse to use mineral ingredients in mortar.', 'Ancient piers were dismantled and rebuilt every single autumn.'],
     answer: 0,
@@ -93,7 +93,7 @@ export const HIGH_QUESTIONS_B = [
     lexile: 1110,
     title: 'The Economics of Empty Seats',
     passage:
-      'Airlines and concert halls share a peculiar constraint: once a plane pushes back or the curtain rises, every unsold seat evaporates forever as lost revenue. That perishability drives dynamic pricing algorithms, which discount early bookings to cover fixed operating costs while charging late business travelers steeper fares for remaining scarce flexibility.',
+      'Airlines and concert halls share a peculiar economic constraint: once a plane departs or the curtain rises, every unsold seat vanishes as lost revenue. That strict perishability drives dynamic pricing algorithms. Early discounts cover fixed operating costs, while steeper last-minute fares target travelers seeking scarce flexibility.',
     question: 'What economic feature pushes airlines to adjust ticket prices dynamically?',
     options: ['Extra seats can be stored cheaply inside airport warehouses.', 'Unsold capacity cannot be saved and loses all value after departure.', 'Late travelers always prefer flying during midnight storms.', 'Fixed costs drop to zero whenever a flight leaves half empty.'],
     answer: 1,
@@ -104,7 +104,7 @@ export const HIGH_QUESTIONS_B = [
     lexile: 1125,
     title: 'Reclaiming Lost Night Skies',
     passage:
-      'Unshielded streetlamps spray nearly as much illumination sideways and skyward as downward onto sidewalks, washing out faint starlight across entire metropolitan basins. Urban lighting advocates argue that dark-sky ordinances rarely require leaving roads gloomy; simply aiming downward-hooded fixtures precisely at pavement reduces glare, saves electricity, and restores nocturnal rhythms for migratory birds.',
+      'Unshielded streetlamps spray nearly as much illumination sideways and skyward as downward onto sidewalks, washing out faint starlight across metropolitan basins. Urban lighting advocates insist dark-sky rules rarely leave roads gloomy. Aiming downward-hooded fixtures precisely at pavement reduces glare, saves power, and restores nocturnal rhythms for migrating birds.',
     question: 'How do dark-sky lighting policies aim to keep streets both safe and dimmer skyward?',
     options: ['By shutting off power stations across entire cities each winter.', 'By painting apartment windows thick black after sunset.', 'By directing shielded lamps strictly downward onto useful paths.', 'By replacing electric poles with bright upward spotlights.'],
     answer: 2,
@@ -115,7 +115,7 @@ export const HIGH_QUESTIONS_B = [
     lexile: 1140,
     title: 'The Checklist Paradox in Medicine',
     passage:
-      'When surgical safety checklists were first introduced in busy operating theaters, some senior physicians bristled, viewing bulleted prompts as insulting to decades of rigorous training. Yet multicenter trials reported sharp drops in avoidable infections and wrong-site errors—demonstrating that even experts falter under fatigue and cascading interruptions unless routine steps are externalized.',
+      'When surgical safety checklists entered busy operating theaters, some senior physicians viewed bulleted prompts as insulting to decades of rigorous training. Multicenter trials soon recorded sharp drops in avoidable infections and wrong-site errors. Even seasoned experts falter under fatigue and interruptions unless routine steps are externalized.',
     question: 'What key insight explains why checklists improved outcomes for experienced surgeons?',
     options: ['Checklists magically teach complex surgical skills in five minutes.', 'Senior doctors no longer participate in hospital operations.', 'Operating rooms stopped encountering stressful emergencies.', 'Written prompts guard against memory slips under pressure and fatigue.'],
     answer: 3,
@@ -126,7 +126,7 @@ export const HIGH_QUESTIONS_B = [
     lexile: 1155,
     title: 'Why Translation Dictionaries Lag Behind',
     passage:
-      'Printed dictionaries strive for authoritative permanence, yet living languages migrate continuously through slang, technological metaphors, and cross-border borrowing. Lexicographers therefore insist their craft is descriptive rather than legislative: rather than dictating how speakers ought to converse, dictionaries record emerging consensus only after words settle into durable community usage.',
+      'Printed dictionaries strive for authoritative permanence, yet living languages migrate continuously through slang, technological metaphors, and cross-border borrowing. Lexicographers therefore insist their craft is descriptive rather than legislative. Rather than dictating how speakers ought to converse, dictionaries record emerging consensus only after words settle into durable usage.',
     question: 'How do modern lexicographers generally view the role of a dictionary?',
     options: ['As a careful record of evolving real-world usage rather than strict law.', 'As an enforceable rulebook that bans all newly coined slang.', 'As a fixed monument that never needs updating after publication.', 'As a private archive hidden from ordinary readers.'],
     answer: 0,
@@ -137,7 +137,7 @@ export const HIGH_QUESTIONS_B = [
     lexile: 1170,
     title: 'The Feedback Loop of Infrastructure',
     passage:
-      'Adding new highway lanes to relieve rush-hour congestion frequently yields puzzlingly short-lived relief. Urban economists trace this pattern to induced demand: as travel speeds temporarily improve, commuters who once rode rail or deferred discretionary trips switch back to driving, gradually refilling the expanded roadway until peak delays approach their prior equilibrium.',
+      'Adding new highway lanes to relieve rush-hour congestion frequently brings surprisingly brief relief. Urban economists trace that pattern to induced demand, where temporary speed gains lure commuters back from rail or off-peak travel. The expanded roadway gradually refills until peak delays approach their earlier equilibrium.',
     question: 'Why does widening a congested highway often fail to eliminate traffic jams permanently?',
     options: ['New asphalt deteriorates twice as fast as older concrete lanes.', 'Faster initial speeds attract additional drivers who refill the extra space.', 'Train networks automatically shut down beside widened roads.', 'Drivers refuse to occupy newly painted outside lanes.'],
     answer: 1,
@@ -148,7 +148,7 @@ export const HIGH_QUESTIONS_B = [
     lexile: 1185,
     title: 'The Ecology of Soil Fungi',
     passage:
-      'Beneath intact forest floors stretches a dense web of microscopic fungal filaments linking the roots of neighboring trees. Far from acting merely as passive decomposers, these symbiotic networks exchange scarce phosphorus and nitrogen for plant-synthesized sugars, allowing shaded saplings to endure decades of canopy dimness before finally claiming sunlight.',
+      'Beneath intact forest floors stretches a dense web of microscopic fungal filaments linking neighboring tree roots. Far from acting merely as passive decomposers, these networks exchange scarce phosphorus and nitrogen for plant-synthesized sugars. That symbiotic trade lets shaded saplings endure decades of dimness before claiming sunlight.',
     question: 'How do underground fungal networks support young shaded trees?',
     options: ['They push tall rival trunks completely out of the valley.', 'They generate intense artificial heat inside winter bark.', 'They trade vital soil nutrients within a symbiotic exchange web.', 'They turn fallen pine needles directly into rainwater.'],
     answer: 2,
@@ -181,7 +181,7 @@ export const HIGH_QUESTIONS_B = [
     lexile: 1230,
     title: 'The Architecture of Acoustic Warmth',
     passage:
-      'Concert halls celebrated for rich, enveloping sound rarely achieve perfection by maximizing sheer volume or sealing walls behind plush velvet. Acousticians balance reflection and diffusion with painstaking geometry: sculpted timber panels scatter high frequencies evenly across balconies so musicians hear one another clearly while melodies linger briefly without collapsing into muddy echo.',
+      'Concert halls celebrated for rich sound rarely succeed by maximizing sheer volume or sealing walls behind heavy velvet. Acousticians balance reflection and diffusion with painstaking geometry. Sculpted timber panels scatter high frequencies evenly across balconies, keeping melodies clear yet warmly resonant without muddy echo.',
     question: 'How do sculpted wooden panels improve acoustics inside great concert halls?',
     options: ['They silence violins so brass instruments dominate every phrase.', 'They disperse sound evenly so notes stay clear yet warmly resonant.', 'They eliminate all reflection until halls sound like open deserts.', 'They vibrate electrically like oversized digital speakers.'],
     answer: 1,
@@ -192,7 +192,7 @@ export const HIGH_QUESTIONS_B = [
     lexile: 1245,
     title: 'When Transparency Backfires',
     passage:
-      'Sunlight is frequently prescribed as the universal remedy for flawed governance, yet empirical studies of legislative committees suggest nuance. When every tentative phrase is broadcast live to partisan audiences, delegates often replace candid problem-solving with theatrical posturing—migrating genuine compromise out of public view into informal corridors where stakes remain manageable.',
+      'Sunlight is frequently prescribed as the universal remedy for flawed governance, yet studies of legislative committees suggest nuance. When every tentative phrase is broadcast live to partisan audiences, delegates often replace candid problem-solving with theatrical posturing. Genuine compromise then migrates into informal corridors where stakes stay manageable.',
     question: 'What unintended effect of total live publicity do researchers document?',
     options: ['Politicians stop reading draft bills before final votes.', 'Broadcast cameras shorten every session to under ten minutes.', 'Performative speeches crowd out candid negotiation in open rooms.', 'Public audiences universally abandon interest in legislation.'],
     answer: 2,
@@ -203,7 +203,7 @@ export const HIGH_QUESTIONS_B = [
     lexile: 1260,
     title: 'The Long Shadow of Time Zones',
     passage:
-      'Before railroad timetables demanded synchronized departures, neighboring towns happily calibrated noon by the local zenith of the sun. Standard time zones smoothed interstate commerce immediately, yet imposed subtle biological asymmetries: residents stationed along the western fringe of a broad zone regularly awaken in deeper darkness and absorb later evening light than neighbors sharing their exact clock.',
+      'Before railroad timetables demanded synchronized departures, neighboring towns happily calibrated noon by the local zenith of the sun. Standard time zones smoothed interstate commerce immediately, yet imposed subtle biological asymmetries. Residents along a broad zone’s western fringe awaken in deeper darkness and absorb later evening light.',
     question: 'What uneven biological effect accompanies broad standardized time zones?',
     options: ['Clocks tick measurably slower near major railway depots.', 'Eastern cities experience sunrise six hours after midnight.', 'Commercial trains lose all power when crossing meridians.', 'People sharing the same clock time live under shifted natural light schedules.'],
     answer: 3,

@@ -5,7 +5,7 @@ export const MID_QUESTIONS_B = [
     lexile: 570,
     title: 'How Cacti Save Rain',
     passage:
-      'Rain falls only a few times a year in dry deserts, yet tall cacti stay plump for months. Instead of sending roots deep underground, they spread thin roots wide just below the surface to drink passing showers quickly, then store water inside thick, waxy stems.',
+      'Rain falls only a few times a year in dry deserts. Still, tall cacti stay plump for months. They do not send roots deep underground. Instead, they spread thin roots wide just below the sand. That lets them drink passing rain fast and store water in thick stems.',
     question: 'Why do desert cacti grow shallow, wide-spreading roots?',
     options: ['To climb smoothly up rocky cliffs', 'To soak up brief surface rain quickly', 'To shade small lizards from midday heat', 'To loosen sand for nearby pine trees'],
     answer: 1,
@@ -16,7 +16,7 @@ export const MID_QUESTIONS_B = [
     lexile: 585,
     title: 'The Honest Ticket Booth',
     passage:
-      'While buying ferry tickets with her uncle, Maya noticed the clerk handed back ten dollars too much change. Even though the line behind them stretched long, Maya stepped forward and pointed out the mistake. The grateful clerk thanked her for keeping the register balanced.',
+      'Maya bought ferry tickets with her uncle. The clerk gave back ten dollars too much change. A long line waited behind them. Still, Maya stepped back and pointed out the error. The clerk smiled gratefully and thanked her for keeping the register balanced.',
     question: 'Why did the clerk thank Maya?',
     options: ['She offered to sweep the wooden dock.', 'She bought extra maps for other tourists.', 'She returned the extra change right away.', 'She helped speed up the boat engine.'],
     answer: 2,
@@ -27,7 +27,7 @@ export const MID_QUESTIONS_B = [
     lexile: 600,
     title: 'Why Ice Floats',
     passage:
-      'Most liquids grow heavier when they freeze solid, sinking straight to the bottom. Water behaves differently: as its molecules lock into ice crystals, tiny open spaces form between them. Because ice takes up more room and weighs less than equal liquid water, it floats on top of lakes, insulating fish swimming below.',
+      'Most liquids grow heavier when they freeze solid and sink. Water behaves in a special way. As water freezes into ice crystals, tiny open spaces form inside. Ice therefore takes up more room and weighs less than liquid water. It floats on top and shields fish below.',
     question: 'What happens to fish in winter thanks to floating ice?',
     options: ['A surface sheet of ice helps protect them below.', 'Solid ice crushes every pond down to dry mud.', 'All liquid water turns immediately into steam.', 'Fish must migrate onto snowy banks to survive.'],
     answer: 0,
@@ -38,7 +38,7 @@ export const MID_QUESTIONS_B = [
     lexile: 615,
     title: 'The Swap Shelf at the Gym',
     passage:
-      'Members at the town recreation center noticed that kids kept outgrowing cleats and shin guards long before the gear wore out. A volunteer built a tidy wooden rack by the entrance where families donate clean equipment and pick up the next size free of charge.',
+      'Kids at the town gym kept outgrowing cleats and shin guards. Most of that gear had not worn out yet. A volunteer built a tidy wooden rack beside the front door. Families donate clean gear there. Others pick up the next size free of charge.',
     question: 'What problem did the wooden rack help solve?',
     options: ['Parking spaces near the entrance filled too quickly.', 'Indoor lights stayed too dim during evening games.', 'Players forgot how to tie their shoelaces.', 'Usable sports gear was being wasted as kids grew.'],
     answer: 3,
@@ -49,7 +49,7 @@ export const MID_QUESTIONS_B = [
     lexile: 630,
     title: 'Carving Step Farms',
     passage:
-      'Farmers living along steep mountain slopes cannot easily plow tilted soil without rainwater washing seeds downhill. For centuries, communities from Peru to southern China have sliced broad, flat steps called terraces into hillsides, slowing runoff so rice and corn crops grow evenly.',
+      'Farmers on steep mountain slopes face a hard problem. Heavy rain washes seeds and soil straight downhill. For centuries, communities from Peru to southern China solved this with terraces. They cut broad, flat steps into the hillsides. These steps slow runoff and keep rice and corn growing evenly.',
     question: 'What is the main advantage of cutting terraces into steep hillsides?',
     options: ['They double the amount of sunlight during winter.', 'They hold back rushing water and keep soil in place.', 'They turn rocky mountain peaks into deep lakes.', 'They allow ships to carry crops directly uphill.'],
     answer: 1,
@@ -60,7 +60,7 @@ export const MID_QUESTIONS_B = [
     lexile: 645,
     title: 'A Stray Dog at the Station',
     passage:
-      'Every Friday evening, commuters stepping off the local train noticed a scruffy brown dog waiting faithfully beside the newsstand. One rainy autumn night, the station manager checked its collar tag and discovered it belonged to a baker two blocks away who had been hospitalized—so the baker’s neighbor happily picked it up.',
+      'Every Friday night, riders left the local train. A scruffy brown dog waited by the newsstand. One rainy evening, the station manager checked its collar tag. He found it belonged to a baker two blocks away who was in the hospital. Soon the baker’s neighbor picked it up happily.',
     question: 'How did the station manager help reunite the dog with its home?',
     options: ['He posted flyers inside every city bus.', 'He taught the dog how to open the gate.', 'He read the identification tag on its collar.', 'He mailed a letter to the train factory.'],
     answer: 2,
@@ -71,7 +71,7 @@ export const MID_QUESTIONS_B = [
     lexile: 660,
     title: 'Why Onions Make Us Cry',
     passage:
-      'When a sharp knife slices cleanly into a raw onion, broken plant cells release mild sulfur gases into the air. Reaching the moist surface of your eyes, these compounds form a tiny sting that prompts tear glands to flush the irritant out. Chilling the onion first slows the gas down.',
+      'A sharp knife slices cleanly into a raw onion. Broken plant cells release mild sulfur gases into the air. Those gases drift up to your moist eyes and cause a tiny sting. Your tear glands rush to wash the irritant away. Chilling the onion first slows that gas down.',
     question: 'Why does putting an onion in the fridge help before chopping it?',
     options: ['Cold temperatures slow the release of stinging gases.', 'Ice turns the onion skin completely sweet.', 'Chilled onions dissolve instantly in warm air.', 'Cold knives block tear glands from ever working.'],
     answer: 0,
@@ -82,7 +82,7 @@ export const MID_QUESTIONS_B = [
     lexile: 675,
     title: 'The Floating Post Office',
     passage:
-      'On a broad lake ringed by mountains in northern India, residents living inside wooden houseboats still receive mail from a postman paddling a narrow painted boat. Even the post office itself floats gently on the water, complete with a bright red stamp counter and a souvenir desk for curious visitors.',
+      'Mountains ring a broad lake in northern India. Many residents live there inside wooden houseboats. A postman paddles a narrow painted boat to bring their mail. Even the post office itself floats gently on the water. It includes a bright red stamp counter and a souvenir desk.',
     question: 'What makes the lake post office unusual?',
     options: ['It opens exclusively during snowy winter nights.', 'It delivers mail using trained mountain goats.', 'It refuses to stamp postcards sent to visitors.', 'Both the building and the delivery route sit on water.'],
     answer: 3,
@@ -93,7 +93,7 @@ export const MID_QUESTIONS_B = [
     lexile: 690,
     title: 'Tuning the School Band',
     passage:
-      'Ten minutes before any orchestra concert begins, audiences hear a steady single note rising from the oboe. Every violin, trumpet, and clarinet adjusts its strings or slides to match that pitch closely; without this shared starting reference, even skillful players would clash uncomfortably once the piece begins.',
+      'Before an orchestra concert begins, the audience hears one steady note. That sound rises clearly from the oboe. Every violin, trumpet, and clarinet adjusts to match that pitch closely. Without this shared starting reference, players would clash once music began. Even skillful musicians need that quick check.',
     question: 'Why does the orchestra tune to one oboe note before performing?',
     options: ['To test whether the stage microphones are plugged in', 'To ensure all instruments play in matching pitch', 'To signal the audience to clap along quietly', 'To warm up wooden seats near the front row'],
     answer: 1,
@@ -104,7 +104,7 @@ export const MID_QUESTIONS_B = [
     lexile: 705,
     title: 'Glow in the Dark Waters',
     passage:
-      'Night swimmers along certain warm bays occasionally watch glowing blue ribbons trail behind every kick and splash. That eerie light comes not from hidden bulbs, but from microscopic plankton that flash briefly when disturbed—a defensive spark biologists believe startles small fish hunting them in darkness.',
+      'Night swimmers in certain warm bays sometimes spot glowing blue water. Bright ribbons trail behind each kick and splash. That light does not come from hidden bulbs. Microscopic plankton flash briefly whenever something disturbs them. Biologists think that spark startles small fish hunting them in the dark.',
     question: 'Why do these tiny sea plankton produce a blue flash when splashed?',
     options: ['To guide cargo ships safely into narrow harbors', 'To absorb moonlight from floating clouds', 'To scare away predators trying to eat them', 'To heat cold ocean waves near the shore'],
     answer: 2,
@@ -115,7 +115,7 @@ export const MID_QUESTIONS_B = [
     lexile: 720,
     title: 'The Power of Handwritten Lists',
     passage:
-      'Although digital note apps make it effortless to copy and rearrange tasks, memory researchers still find surprising value in writing a short checklist by hand. Forming letters slowly engages finger movements and visual spacing, giving the brain extra cues that make items easier to recall later without peeking.',
+      'Digital note apps make it easy to copy and sort tasks. Still, memory researchers see surprising value in handwritten checklists. Forming letters slowly engages finger motions and visual spacing. Those extra signals give the brain stronger memory cues. Later, people recall listed items more easily without peeking.',
     question: 'Why might writing a short list by hand improve memory?',
     options: ['Slow handwriting adds physical and visual cues for recall.', 'Paper notebooks automatically remind users with alarms.', 'Typing destroys every saved file after twenty minutes.', 'Ink smells prevent people from forgetting appointments.'],
     answer: 0,
@@ -126,7 +126,7 @@ export const MID_QUESTIONS_B = [
     lexile: 735,
     title: 'Bicycles That Charge Lamps',
     passage:
-      'Long before rechargeable bike batteries became common, many commuters relied on small cylindrical generators pressed gently against the spinning tire. Each turn of the wheel spun a tiny magnet inside copper wire, converting pedaling energy straight into steady headlight glow—though riders felt a faint extra drag uphill.',
+      'Long before rechargeable bike batteries existed, commuters powered lamps by pedaling. They pressed small cylinder generators gently against a spinning tire. Each wheel turn spun a magnet inside copper wire. That motion turned energy into steady headlight glow. Still, riders felt a faint extra drag uphill.',
     question: 'What minor drawback came with tire-powered bicycle lights?',
     options: ['Headlights only worked when the bike stood completely still.', 'Copper wires melted whenever riders turned left.', 'The tires turned bright red during rainy evenings.', 'Turning the generator added slight pedaling resistance.'],
     answer: 3,
@@ -137,7 +137,7 @@ export const MID_QUESTIONS_B = [
     lexile: 750,
     title: 'The Forgotten Bridge Sign',
     passage:
-      'While repainting an old wooden footbridge outside town, crew members scraped away four coats of peeling green paint and uncovered a carved warning dated 1898: “Walk horses slowly—no galloping across.” Historians saved the plank as a reminder that traffic safety rules existed long before gasoline cars arrived.',
+      'Workers repainted an old wooden footbridge outside town. They scraped away four coats of peeling green paint. Underneath sat a carved warning from 1898: “Walk horses slowly—no galloping across.” Historians saved the old plank right away. It showed that traffic safety rules existed long before gasoline cars.',
     question: 'What did the uncovered wooden sign remind historians of?',
     options: ['Cars traveled faster in 1898 than they do today.', 'Green paint always preserves wood for five centuries.', 'Safety rules for travelers predate modern automobiles.', 'Bridges were built exclusively for heavy freight trains.'],
     answer: 2,
@@ -148,7 +148,7 @@ export const MID_QUESTIONS_B = [
     lexile: 765,
     title: 'How Termites Cool Their Mounds',
     passage:
-      'In sun-baked African savannas, termite mounds soar taller than buses while keeping inner nurseries remarkably cool. Engineers studying these clay towers discovered a web of vertical chimneys that pulls stale warm air upward and draws fresh night breezes down inside—inspiring passive cooling systems inside modern office buildings.',
+      'Termite mounds on African savannas can tower taller than buses. Yet inner nurseries stay remarkably cool under harsh sun. Engineers discovered a network of vertical chimneys inside those clay towers. Stale warm air rises out while cool night air flows down. The design inspired passive cooling in modern offices.',
     question: 'What modern design challenge have termite mounds helped inspire?',
     options: ['Building low-energy ventilation for cooling buildings', 'Designing underwater tunnels for fast freight trains', 'Creating stronger glass windows for cold climates', 'Inventing waterproof paper maps for mountain hikers'],
     answer: 0,
@@ -159,7 +159,7 @@ export const MID_QUESTIONS_B = [
     lexile: 780,
     title: 'Why Bridges Have Gaps',
     passage:
-      'Drivers crossing a long highway overpass often notice narrow toothed metal strips rattling softly beneath their tires. Far from being cracked pavement, these expansion joints leave deliberate breathing room so steel beams can stretch slightly in July heat and shrink in January frost without buckling.',
+      'Drivers on long highway overpasses often notice toothed metal strips rattling softly under their tires. Those gaps are not cracked pavement. Engineers build them as deliberate expansion joints. Steel beams stretch slightly in July heat and shrink in January frost. Breathing room stops the deck from buckling.',
     question: 'Why do engineers build metal expansion joints into long bridges?',
     options: ['To collect rainwater for watering nearby trees', 'To let bridge decks expand and contract with temperature shifts', 'To force drivers to stop and pay extra tolls', 'To create louder warning echoes for passing boats'],
     answer: 1,
@@ -170,7 +170,7 @@ export const MID_QUESTIONS_B = [
     lexile: 795,
     title: 'Learning From Wrong Guesses',
     passage:
-      'Students often skip pre-tests because guessing blindly before reading a lesson feels awkward and unproductive. Yet educational experiments demonstrate that attempting an answer first—even when you miss—primes curiosity and focuses attention tightly on the exact concept once the correct explanation finally appears.',
+      'Many students skip pre-tests before reading a lesson. Guessing blindly feels awkward and seems unproductive. Yet classroom experiments reveal a surprising advantage. Trying to answer first—even when you miss—primes your curiosity right away. You pay far closer attention once the real explanation appears.',
     question: 'Why do researchers recommend trying a question before studying the answer?',
     options: ['Wrong guesses automatically grant extra points on final exams.', 'Pre-tests shorten every textbook chapter by half.', 'Making an attempt sharpens attention for the real explanation.', 'Skipping reading entirely guarantees better test scores.'],
     answer: 2,
@@ -181,7 +181,7 @@ export const MID_QUESTIONS_B = [
     lexile: 810,
     title: 'The Silk Road’s Real Cargo',
     passage:
-      'School textbooks often highlight bolts of shimmering silk moving westward across ancient Asia, yet historians remind us that ideas traveled just as far along those desert trails. Papermaking techniques, musical instruments, spices, and mathematical numerals quietly hopped from oasis to oasis alongside camel caravans.',
+      'Textbooks often highlight bolts of silk traveling westward across ancient Asia. Historians remind us that ideas traveled just as far along those desert trails. Papermaking skills, musical instruments, spices, and new numerals moved alongside camel caravans. Knowledge quietly hopped from oasis to oasis.',
     question: 'What broader point does the author make about the Silk Road?',
     options: ['Camels refused to carry any goods heavier than paper.', 'Travelers traded exclusively inside coastal port cities.', 'Spices vanished completely before reaching Europe.', 'Cultural knowledge spread along the routes as much as luxury goods.'],
     answer: 3,
@@ -192,7 +192,7 @@ export const MID_QUESTIONS_B = [
     lexile: 825,
     title: 'Why Fresh Paint Changes Color',
     passage:
-      'Homeowners frequently feel startled when a living room wall looks darker the evening after painting than it did on the small cardboard sample strip. Lighting temperature and surrounding furniture alter how eyes judge pigment; testing a wide patch directly on the wall across morning and evening light prevents costly surprises.',
+      'Homeowners often feel startled after painting a living room wall. By evening, the color looks darker than on the store sample strip. Room lighting and nearby furniture alter how eyes read pigment. Testing a wide patch directly on the wall across morning and evening light prevents costly surprises.',
     question: 'How can painters avoid being surprised by a wall’s final shade?',
     options: ['Try a larger sample patch on the wall at different times of day.', 'Choose the darkest card available inside a bright store.', 'Keep every curtain permanently closed after painting.', 'Paint only ceilings instead of testing living room walls.'],
     answer: 0,
@@ -203,7 +203,7 @@ export const MID_QUESTIONS_B = [
     lexile: 840,
     title: 'Keeping Ancient Recipes Alive',
     passage:
-      'When grandmothers pass down family stews by saying “add a handful of salt” or “cook until it smells ready,” young cooks often struggle to copy the exact flavor. Culinary historians now record cooks’ hands on video and weigh each pinch on kitchen scales so subtle household traditions do not disappear silently.',
+      'Many grandmothers share family stew recipes without exact numbers. They say “add a handful of salt” or “cook until it smells ready.” Young cooks often struggle to match that original flavor. Food historians now film cooks’ hands and weigh every pinch. Those records keep fragile household traditions alive.',
     question: 'Why do food historians weigh ingredients while filming traditional cooks?',
     options: ['To speed up restaurant kitchens using fewer pots', 'To preserve imprecise spoken instructions before they are lost', 'To prove ancient recipes contained no vegetables', 'To discourage families from cooking meals at home'],
     answer: 1,
@@ -214,7 +214,7 @@ export const MID_QUESTIONS_B = [
     lexile: 855,
     title: 'The Mystery of Sleepy Cats',
     passage:
-      'Domestic cats often curl up for fourteen to sixteen hours a day, leading owners to assume they are simply lazy. In fact, much of that rest is light dozing with ears still swiveling toward faint creaks. As small hunters built for sudden sprints rather than long chases, cats conserve sharp bursts of energy between short patrols.',
+      'House cats curl up for fourteen to sixteen hours each day. Many owners assume they are simply lazy. In truth, much of that rest is light dozing with ears swiveling toward faint creaks. Cats are small hunters built for sudden sprints rather than long chases. They save bursts of energy between patrols.',
     question: 'Why do house cats spend so many hours lightly dozing?',
     options: ['They lose all hearing whenever sunlight fades.', 'They store winter fat like bears inside caves.', 'They save energy for brief, sudden bursts of activity.', 'They cannot dream unless humans play loud music.'],
     answer: 2,
@@ -225,7 +225,7 @@ export const MID_QUESTIONS_B = [
     lexile: 870,
     title: 'Urban Birdsong at Dawn',
     passage:
-      'Ornithologists comparing recordings from busy city avenues and quiet pine forests noticed that urban robins sing noticeably higher notes—and sometimes start earlier before rush hour begins. Rising pitch helps their melodies cut above low-frequency rumble from buses and trucks, letting mates still hear each other across concrete blocks.',
+      'Biologists compared bird recordings from busy avenues and quiet pine forests. Urban robins sang noticeably higher notes than forest birds. Some even started earlier before morning rush hour began. Higher pitches cut cleanly above low-frequency bus and truck rumble. That lets mates hear each other across concrete blocks.',
     question: 'Why do city robins often sing at a higher pitch than forest robins?',
     options: ['High notes keep tall apartment buildings cooler.', 'Forest trees absorb every sound above middle pitch.', 'City birds prefer imitating loud car horns.', 'Higher pitches stand out above low traffic noise.'],
     answer: 3,
@@ -236,7 +236,7 @@ export const MID_QUESTIONS_B = [
     lexile: 885,
     title: 'The Forgotten Sound of Telegraph Keys',
     passage:
-      'Before telephones carried human voices across continents, telegraph operators tapped crisp bursts of dots and dashes along copper lines stretching beside railroad tracks. Experienced clerks learned to recognize individual senders purely by rhythm—much like distinguishing a friend’s footsteps echoing down a quiet hallway.',
+      'Long before telephones spanned continents, telegraph operators sent messages along copper wires beside railroads. They tapped crisp patterns of dots and dashes by hand. Experienced clerks learned to recognize individual senders purely by rhythm. It worked much like hearing a friend’s familiar footsteps down a quiet hallway.',
     question: 'How did seasoned telegraph operators recognize who was sending a message?',
     options: ['By the distinctive tapping rhythm unique to each sender', 'By smelling the ink printed onto every envelope', 'By watching flashes reflected off passing clouds', 'By weighing the length of copper wire afterward'],
     answer: 0,
@@ -247,7 +247,7 @@ export const MID_QUESTIONS_B = [
     lexile: 900,
     title: 'Why Maps Put North at the Top',
     passage:
-      'Modern wall maps almost universally place north along the top edge, yet there is no scientific law in space requiring that layout. Medieval European charts often pointed east toward Jerusalem, while early Arabic world maps placed south at the top. Standard north-up design solidified only after magnetic compasses and printed atlases grew widespread.',
+      'Modern wall maps almost always place north along the top edge. Yet no law of physics requires that layout. Medieval European charts often pointed east toward Jerusalem. Early Arabic world maps placed south at the top instead. North-up maps became standard only after compasses and printed atlases spread widely.',
     question: 'What does the passage show about placing north at the top of maps?',
     options: ['Gravity pulls every compass straight toward printed tops.', 'It reflects historical custom rather than a physical requirement.', 'Arabic sailors never drew coastlines or islands.', 'Medieval charts used satellite images from orbit.'],
     answer: 1,
@@ -258,7 +258,7 @@ export const MID_QUESTIONS_B = [
     lexile: 915,
     title: 'Rain Gardens on City Corners',
     passage:
-      'During heavy summer storms, rainwater racing across concrete streets often overwhelms city drains and washes motor oil straight into local rivers. Some neighborhoods now carve shallow planted basins beside curbs to catch runoff temporarily, letting deep-rooted native grasses filter pollutants slowly as moisture soaks back into the ground.',
+      'During heavy summer storms, rainwater races across paved city streets. It often overwhelms drains and washes motor oil straight into rivers. Some neighborhoods now carve shallow planted basins beside curbs to catch runoff temporarily. Deep-rooted native grasses filter out pollutants slowly as water soaks back into the soil.',
     question: 'What dual function do curbside rain gardens perform during storms?',
     options: ['They widen parking lanes and dry up underground wells.', 'They freeze puddles instantly and block street trees.', 'They slow runoff flooding while naturally filtering polluted water.', 'They pump salty seawater straight into residential yards.'],
     answer: 2,
@@ -269,7 +269,7 @@ export const MID_QUESTIONS_B = [
     lexile: 930,
     title: 'Why Old Photographs Fade',
     passage:
-      'Family albums stored in bright living rooms slowly lose their vivid blues and deep shadows, drifting into pale sepia tones over decades. Ultraviolet rays in daylight break apart delicate chemical dyes inside paper prints—which is why museum curators keep historic photographs in dim, climate-controlled drawers and display high-resolution copies instead.',
+      'Family photo albums kept in bright living rooms slowly lose their vivid blues and deep shadows. Over decades, the prints drift into pale sepia tones. Ultraviolet rays in daylight break apart delicate chemical dyes in paper. Museum curators therefore store original historic photos in dim drawers and exhibit copies instead.',
     question: 'Why do museums frequently show replicas of rare historic photographs?',
     options: ['Visitors prefer bright cartoon drawings over old prints.', 'Original photographs weigh too much to hang on walls.', 'Dim drawers make paper dyes grow brighter every week.', 'Light exposure gradually damages original chemical dyes.'],
     answer: 3,
@@ -280,7 +280,7 @@ export const MID_QUESTIONS_B = [
     lexile: 945,
     title: 'The Economics of Borrowing Tools',
     passage:
-      'A typical household electric drill spends most of its lifetime gathering dust on a garage shelf, used for perhaps fifteen minutes total each year. Community tool libraries challenge the habit of owning everything privately: by sharing sturdy, well-maintained equipment across dozens of homes, members save storage space, repair costs, and raw factory materials.',
+      'A typical household electric drill spends most of its life gathering dust on a garage shelf. Many owners use it for barely fifteen minutes total each year. Community tool libraries challenge the habit of owning everything privately. Sharing sturdy equipment across dozens of homes saves storage space, repair costs, and raw materials.',
     question: 'What core inefficiency do community tool libraries aim to address?',
     options: ['Expensive items bought individually often sit idle almost all year.', 'Hardware stores refuse to sell screws to apartment renters.', 'Electric drills stop functioning after fifteen minutes total.', 'Sharing equipment forces every family to build a garage.'],
     answer: 0,
@@ -291,7 +291,7 @@ export const MID_QUESTIONS_B = [
     lexile: 960,
     title: 'How Dogs Read Human Gestures',
     passage:
-      'Even clever chimpanzees often struggle to interpret a silent human finger pointing toward a hidden treat. Domestic dogs, by contrast, track eye direction and pointing cues almost effortlessly from puppyhood. Evolutionary biologists suggest thousands of years living closely alongside people favored animals skilled at noticing subtle social signals.',
+      'Even clever chimpanzees often struggle to read a silent human finger pointing toward a hidden treat. Domestic dogs, by contrast, track gaze and pointing cues almost effortlessly from puppyhood. Evolutionary biologists think thousands of years beside humans favored dogs skilled at noticing subtle social signals.',
     question: 'What ability distinguishes domestic dogs in pointing-cue experiments?',
     options: ['They solve algebra puzzles faster than adult primates.', 'They readily follow human gestures and gaze toward hidden items.', 'They ignore human faces whenever snacks are placed nearby.', 'They rely strictly on eyesight without ever using smell.'],
     answer: 1,
@@ -302,7 +302,7 @@ export const MID_QUESTIONS_B = [
     lexile: 975,
     title: 'The Quiet Rhythm of Crosswalks',
     passage:
-      'At busy intersections, pedestrian crossings also emit faint rhythmic chirps or slow ticking vibrations beneath the push button. Far from being accidental electronic noise, these tactile and audio pulses communicate exact timing to blind travelers—indicating clearly when oncoming traffic has halted and how swiftly the crossing window is closing.',
+      'At busy intersections, pedestrian crossings often emit faint rhythmic chirps. Many also send slow ticking vibrations beneath the push button. Far from being accidental electronic noise, these pulses communicate exact timing to blind travelers. They show when oncoming traffic has stopped and how quickly the crossing window is closing.',
     question: 'What purpose do rhythmic chirps and vibrations serve at crosswalks?',
     options: ['They alert nearby birds to stay away from power lines.', 'They remind cyclists to pedal faster against red lights.', 'They keep street lamps from overheating at midnight.', 'They help visually impaired walkers cross safely on time.'],
     answer: 3,

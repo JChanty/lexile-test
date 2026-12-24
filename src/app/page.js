@@ -43,7 +43,7 @@ const TEXT_SAMPLES = [
 ];
 
 const REASON_LABELS = {
-  stable: '连续 10 题稳定测定',
+  stable: `连续 ${STABLE_WINDOW} 题稳定测定`,
   max: `已达 ${MAX_QUESTIONS} 题估算`,
   manual: '提前结算估算',
   exhausted: '题库已测完估算',
@@ -538,7 +538,7 @@ export default function HomePage() {
               <span className="eyebrow">Binary-Step Adaptive Assessment</span>
               <h2 className="hero-title">答对加难、答错降难，稳定测定蓝思值</h2>
               <p className="hero-desc">
-                不再固定 10 题草草收尾。系统会从 {QUESTIONS.length} 道阶梯难度双卷短文（{QUESTION_MIN}L–{QUESTION_MAX}L）中动态出题，每次对错反转时步长折半，直到连续 {STABLE_WINDOW} 题稳定落在 {STABLE_RANGE}L 区间内才正式定级。
+                不再靠少数固定题目草草收尾。系统会从 {QUESTIONS.length} 道阶梯难度双卷短文（{QUESTION_MIN}L–{QUESTION_MAX}L）中动态出题，每次对错反转时步长折半，直到连续 {STABLE_WINDOW} 题稳定落在 {STABLE_RANGE}L 区间内才正式定级。
               </p>
 
               <div className="feature-strip">

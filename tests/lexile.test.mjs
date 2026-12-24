@@ -7,6 +7,7 @@ import {
   STABLE_RANGE,
   STABLE_WINDOW,
   START_LEVELS,
+  countSyllables,
   createAdaptiveState,
   estimateLexile,
   estimateTextLexile,
@@ -100,7 +101,42 @@ test('二分步长自适应：对升错降、方向反转折半并支持连对�
   assert.ok(state.step >= MIN_STEP);
 });
 
-test('模拟真实考生（820L 与全对顶格）均可在无重复前提下达成连续 10 题稳定', () => {
+test('难度梯度校准：各蓝思桶平均句长与平均音节严格随难度递增', () => {
+  assert.equal(STABLE_WINDOW, 7, '稳定判定窗口应为 7 题');
+  const buckets = [
+    [150, 449],
+    [450, 749],
+    [750, 1049],
+    [1050, 1455],
+  ];
+  const metrics = buckets.map(([lo, hi]) => {
+    const items = QUESTIONS.filter((q) => q.lexile >= lo && q.lexile <= hi);
+    let aslSum = 0;
+    let aswSum = 0;
+    for (const q of items) {
+      const words = q.passage.match(/[A-Za-z]+(?:['’-][A-Za-z]+)*/g) || [];
+      const masked = q.passage.replace(/(\d)\.(\d)/g, '$1_$2');
+      const sents = (masked.match(/[^.!?\n]+[.!?\n]*/g) || [masked]).filter((s) => /[A-Za-z]{2,}/.test(s)).length || 1;
+      aslSum += words.length / sents;
+      aswSum += words.reduce((sum, w) => sum + countSyllables(w), 0) / words.length;
+    }
+    return { range: `${lo}-${hi}`, asl: aslSum / items.length, asw: aswSum / items.length };
+  });
+
+  for (let i = 1; i < metrics.length; i += 1) {
+    assert.ok(
+      metrics[i].asl > metrics[i - 1].asl + 2,
+      `平均句长未显著递增: ${metrics[i - 1].range}(${metrics[i - 1].asl.toFixed(1)}) vs ${metrics[i].range}(${metrics[i].asl.toFixed(1)})`
+    );
+    assert.ok(
+      metrics[i].asw > metrics[i - 1].asw + 0.1,
+      `平均音节未显著递增: ${metrics[i - 1].range}(${metrics[i - 1].asw.toFixed(2)}) vs ${metrics[i].range}(${metrics[i].asw.toFixed(2)})`
+    );
+  }
+  assert.ok(metrics[0].asl <= 7.0, `低阶 150-449L 平均句长应保持短句 (≤7)，实得 ${metrics[0].asl.toFixed(1)}`);
+});
+
+test('模拟真实考生（820L 与全对顶格）均可在无重复前提下达成连续 7 题稳定', () => {
   const simulate = (isCorrectFn, startTheta = 640) => {
     let state = createAdaptiveState(startTheta);
     const answered = [];
@@ -119,17 +155,17 @@ test('模拟真实考生（820L 与全对顶格）均可在无重复前提下达
   };
 
   const mid = simulate((lexile) => lexile <= 820, 640);
-  assert.equal(mid.stab.isStable, true, '820L 模拟考生应达成 10 题稳定');
+  assert.equal(mid.stab.isStable, true, '820L 模拟考生应达成 7 题稳定');
   assert.ok(mid.stab.count >= STABLE_WINDOW);
   assert.ok(mid.stab.spread <= STABLE_RANGE);
   assert.equal(new Set(mid.answered.map((item) => item.id)).size, mid.answered.length);
 
   const top = simulate(() => true, 640);
-  assert.equal(top.stab.isStable, true, '全对考生也应在顶格区间无重复达成 10 题稳定');
+  assert.equal(top.stab.isStable, true, '全对考生也应在顶格区间无重复达成 7 题稳定');
   assert.ok(top.stab.min >= 1275);
 
   const bottom = simulate(() => false, 640);
-  assert.equal(bottom.stab.isStable, true, '全错考生也应在底格区间无重复达成 10 题稳定');
+  assert.equal(bottom.stab.isStable, true, '全错考生也应在底格区间无重复达成 7 题稳定');
   assert.ok(bottom.stab.max <= 330);
 });
 
