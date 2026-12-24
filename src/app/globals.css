@@ -1312,7 +1312,7 @@ textarea:focus-visible {
     gap: 9px;
   }
 
-  .stat-grid > :last-child {
+  .stat-grid:not(.stat-grid-4) > :last-child {
     grid-column: 1 / -1;
   }
 
