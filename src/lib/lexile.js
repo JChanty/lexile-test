@@ -233,12 +233,13 @@ export function pickNextQuestion(questions, answeredIds, targetLexile, seenIds =
     if (dist < minDist) minDist = dist;
   }
 
-  // 允许 15L 邻近容差优先抽选未做过的平行卷题目，重测不易撞题。
+  // 优先级：同距未见 > ±15L 邻近未见 > 同距已见，兼顾精确难度与重测不撞题。
+  const exactPool = available.filter((q) => Math.abs(q.lexile - targetLexile) === minDist);
+  const unseenExact = exactPool.filter((q) => !seen.has(q.id));
   const unseenNear = available.filter(
     (q) => !seen.has(q.id) && Math.abs(q.lexile - targetLexile) <= minDist + 15
   );
-  const exactPool = available.filter((q) => Math.abs(q.lexile - targetLexile) === minDist);
-  const pool = unseenNear.length ? unseenNear : exactPool;
+  const pool = unseenExact.length ? unseenExact : unseenNear.length ? unseenNear : exactPool;
   return pool[Math.floor(Math.random() * pool.length)];
 }
 

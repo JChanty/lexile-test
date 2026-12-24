@@ -54,8 +54,20 @@ test('题库完整：176 题、ID 与标题唯一、每 15L 双平行题且 A/B/
 test('防重复选题：优先抽选近期未做过的同档平行题', () => {
   const pairAt645 = QUESTIONS.filter((q) => q.lexile === 645);
   assert.equal(pairAt645.length, 2);
-  const picked = pickNextQuestion(QUESTIONS, [], 645, [pairAt645[0].id]);
-  assert.equal(picked.id, pairAt645[1].id, '同档位一题已见时应优先选另一道平行题');
+  for (let i = 0; i < 20; i += 1) {
+    const picked = pickNextQuestion(QUESTIONS, [], 645, [pairAt645[0].id]);
+    assert.equal(picked.id, pairAt645[1].id, '同档位一题已见时应稳定优先选另一道平行题');
+  }
+  const nearFallback = pickNextQuestion(
+    QUESTIONS,
+    [],
+    645,
+    pairAt645.map((q) => q.id)
+  );
+  assert.ok(
+    Math.abs(nearFallback.lexile - 645) === 15 && !pairAt645.some((q) => q.id === nearFallback.id),
+    '同档两题都已见时应回退到 ±15L 邻近未见题'
+  );
 });
 
 test('二分步长自适应：对升错降、方向反转折半并支持连对跳出', () => {
