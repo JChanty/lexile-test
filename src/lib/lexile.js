@@ -219,21 +219,27 @@ export function getStabilityMetrics(responses) {
 }
 
 /**
- * 选取未答题目中难度最贴近当前能力估计的题目。
+ * 选取未答题目中难度最贴近目标的题目；在距离相差 ≤15L 内优先避开近期已做题并随机抽选。
  */
-export function pickNextQuestion(questions, answeredIds, targetLexile) {
+export function pickNextQuestion(questions, answeredIds, targetLexile, seenIds = []) {
   const answered = answeredIds instanceof Set ? answeredIds : new Set(answeredIds);
-  let best = null;
-  let bestDist = Infinity;
-  for (const q of questions) {
-    if (answered.has(q.id)) continue;
+  const seen = seenIds instanceof Set ? seenIds : new Set(seenIds);
+  const available = questions.filter((q) => !answered.has(q.id));
+  if (!available.length) return null;
+
+  let minDist = Infinity;
+  for (const q of available) {
     const dist = Math.abs(q.lexile - targetLexile);
-    if (dist < bestDist) {
-      bestDist = dist;
-      best = q;
-    }
+    if (dist < minDist) minDist = dist;
   }
-  return best;
+
+  // 允许 15L 邻近容差优先抽选未做过的平行卷题目，重测不易撞题。
+  const unseenNear = available.filter(
+    (q) => !seen.has(q.id) && Math.abs(q.lexile - targetLexile) <= minDist + 15
+  );
+  const exactPool = available.filter((q) => Math.abs(q.lexile - targetLexile) === minDist);
+  const pool = unseenNear.length ? unseenNear : exactPool;
+  return pool[Math.floor(Math.random() * pool.length)];
 }
 
 export function getLexileProfile(lexile) {

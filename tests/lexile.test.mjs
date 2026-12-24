@@ -17,18 +17,19 @@ import {
   stepAdaptiveState,
 } from '../src/lib/lexile.js';
 
-test('题库完整：88 题、ID 唯一、每 15L 递增且 A/B/C/D 均等分布', () => {
-  assert.equal(QUESTIONS.length, 88);
+test('题库完整：176 题、ID 与标题唯一、每 15L 双平行题且 A/B/C/D 均等分布', () => {
+  assert.equal(QUESTIONS.length, 176);
   const ids = new Set();
+  const titles = new Set();
+  const levelCounts = new Map();
   const answerCounts = [0, 0, 0, 0];
 
-  for (let i = 0; i < QUESTIONS.length; i += 1) {
-    const q = QUESTIONS[i];
+  for (const q of QUESTIONS) {
     assert.ok(!ids.has(q.id), `重复题目 ID: ${q.id}`);
+    assert.ok(!titles.has(q.title), `重复题目标题: ${q.title}`);
     ids.add(q.id);
-    if (i > 0) {
-      assert.equal(q.lexile - QUESTIONS[i - 1].lexile, 15, `难度间距不为 15L: ${q.id}`);
-    }
+    titles.add(q.title);
+    levelCounts.set(q.lexile, (levelCounts.get(q.lexile) || 0) + 1);
     assert.equal(q.options.length, 4, `${q.id} 选项数应为 4`);
     assert.ok(q.answer >= 0 && q.answer <= 3, `${q.id} 答案索引越界`);
     assert.ok(q.passage.trim().length > 30, `${q.id} 短文过短`);
@@ -36,9 +37,25 @@ test('题库完整：88 题、ID 唯一、每 15L 递增且 A/B/C/D 均等分布
     answerCounts[q.answer] += 1;
   }
 
+  const levels = [...levelCounts.keys()].sort((a, b) => a - b);
+  assert.equal(levels.length, 88, '应覆盖 88 个难度档位');
+  for (let i = 0; i < levels.length; i += 1) {
+    assert.equal(levelCounts.get(levels[i]), 2, `${levels[i]}L 应有 2 道平行题`);
+    if (i > 0) {
+      assert.equal(levels[i] - levels[i - 1], 15, `难度间距不为 15L: ${levels[i]}`);
+    }
+  }
+
   for (const count of answerCounts) {
     assert.equal(count, QUESTIONS.length / 4, 'ABCD 正确选项数量应均等');
   }
+});
+
+test('防重复选题：优先抽选近期未做过的同档平行题', () => {
+  const pairAt645 = QUESTIONS.filter((q) => q.lexile === 645);
+  assert.equal(pairAt645.length, 2);
+  const picked = pickNextQuestion(QUESTIONS, [], 645, [pairAt645[0].id]);
+  assert.equal(picked.id, pairAt645[1].id, '同档位一题已见时应优先选另一道平行题');
 });
 
 test('二分步长自适应：对升错降、方向反转折半并支持连对跳出', () => {

@@ -24,6 +24,7 @@ import {
 
 const OPTION_KEYS = ['A', 'B', 'C', 'D'];
 const HISTORY_KEY = 'lexile_lab_history_v2';
+const SEEN_KEY = 'lexile_lab_seen_v1';
 const TIER_LABELS = ['启蒙', '基础', '成长', '独立', '高阶', '学术'];
 
 const TEXT_SAMPLES = [
@@ -311,6 +312,7 @@ export default function HomePage() {
   const [responses, setResponses] = useState([]);
   const [finishReason, setFinishReason] = useState('stable');
   const [history, setHistory] = useState([]);
+  const [seenIds, setSeenIds] = useState([]);
   const [showReview, setShowReview] = useState(false);
   const [sampleText, setSampleText] = useState(TEXT_SAMPLES[1].text);
 
@@ -321,8 +323,23 @@ export default function HomePage() {
         const parsed = JSON.parse(saved);
         if (Array.isArray(parsed)) setHistory(parsed);
       }
+      const savedSeen = window.localStorage.getItem(SEEN_KEY);
+      if (savedSeen) {
+        const parsedSeen = JSON.parse(savedSeen);
+        if (Array.isArray(parsedSeen)) setSeenIds(parsedSeen);
+      }
     } catch {
       // 忽略无痕模式或损坏的本地缓存。
+    }
+  }, []);
+
+  const persistSeen = useCallback((nextIds) => {
+    const trimmed = nextIds.length >= QUESTIONS.length - 16 ? [] : nextIds;
+    setSeenIds(trimmed);
+    try {
+      window.localStorage.setItem(SEEN_KEY, JSON.stringify(trimmed));
+    } catch {
+      // 忽略存储配额限制。
     }
   }, []);
 
@@ -388,7 +405,7 @@ export default function HomePage() {
   const startQuiz = useCallback(() => {
     const level = START_LEVELS.find((item) => item.id === startId) || START_LEVELS[1];
     const initAdaptive = createAdaptiveState(level.startTheta);
-    const first = pickNextQuestion(QUESTIONS, [], level.startTheta);
+    const first = pickNextQuestion(QUESTIONS, [], level.startTheta, seenIds);
     setPriorMean(level.startTheta);
     setAdaptive(initAdaptive);
     setResponses([]);
@@ -396,7 +413,7 @@ export default function HomePage() {
     setShowReview(false);
     setCurrentQuestion(first);
     setStage('quiz');
-  }, [startId]);
+  }, [startId, seenIds]);
 
   const submitAnswer = useCallback(
     (optionIndex) => {
@@ -405,6 +422,9 @@ export default function HomePage() {
       const nextAdaptive = stepAdaptiveState(adaptive, currentQuestion.lexile, correct);
       setSelectedOption(optionIndex);
       setAdaptive(nextAdaptive);
+      if (!seenIds.includes(currentQuestion.id)) {
+        persistSeen([...seenIds, currentQuestion.id]);
+      }
       setResponses((prev) => [
         ...prev,
         {
@@ -421,7 +441,7 @@ export default function HomePage() {
         },
       ]);
     },
-    [stage, currentQuestion, selectedOption, adaptive]
+    [stage, currentQuestion, selectedOption, adaptive, seenIds, persistSeen]
   );
 
   const readyToFinish =
@@ -443,7 +463,8 @@ export default function HomePage() {
     const nextQ = pickNextQuestion(
       QUESTIONS,
       responses.map((item) => item.id),
-      adaptive.target
+      adaptive.target,
+      seenIds
     );
 
     if (!nextQ) {
@@ -453,7 +474,7 @@ export default function HomePage() {
 
     setCurrentQuestion(nextQ);
     setSelectedOption(null);
-  }, [stage, selectedOption, stability.isStable, responses, adaptive.target, finishQuiz]);
+  }, [stage, selectedOption, stability.isStable, responses, adaptive.target, seenIds, finishQuiz]);
 
   useEffect(() => {
     if (tab !== 'quiz' || stage !== 'quiz') return undefined;
@@ -517,7 +538,7 @@ export default function HomePage() {
               <span className="eyebrow">Binary-Step Adaptive Assessment</span>
               <h2 className="hero-title">答对加难、答错降难，稳定测定蓝思值</h2>
               <p className="hero-desc">
-                不再固定 10 题草草收尾。系统会从 88 道阶梯难度短文（{QUESTION_MIN}L–{QUESTION_MAX}L）中动态出题，每次对错反转时步长折半，直到连续 {STABLE_WINDOW} 题稳定落在 {STABLE_RANGE}L 区间内才正式定级。
+                不再固定 10 题草草收尾。系统会从 {QUESTIONS.length} 道阶梯难度双卷短文（{QUESTION_MIN}L–{QUESTION_MAX}L）中动态出题，每次对错反转时步长折半，直到连续 {STABLE_WINDOW} 题稳定落在 {STABLE_RANGE}L 区间内才正式定级。
               </p>
 
               <div className="feature-strip">
@@ -530,8 +551,8 @@ export default function HomePage() {
                   <span>最近连续 {STABLE_WINDOW} 题跨度 ≤ {STABLE_RANGE}L 即测定</span>
                 </div>
                 <div className="feature-pill">
-                  <strong>88 题全梯度库</strong>
-                  <span>每 15L 一档，实时绘制收敛轨迹</span>
+                  <strong>{QUESTIONS.length} 题双卷题库</strong>
+                  <span>每 15L 双平行题，重测优先出新题</span>
                 </div>
               </div>
 
