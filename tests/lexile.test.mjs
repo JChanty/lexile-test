@@ -52,6 +52,34 @@ test('题库完整：176 题、ID 与标题唯一、每 15L 双平行题且 A/B/
   }
 });
 
+test('选项长度无偏差：最长与最短答案占比均衡且均长比接近 1.0', () => {
+  let strictLongest = 0;
+  let strictShortest = 0;
+  let ansSum = 0;
+  let distSum = 0;
+  for (const q of QUESTIONS) {
+    const lens = q.options.map((o) => o.trim().length);
+    const al = lens[q.answer];
+    const maxL = Math.max(...lens);
+    const minL = Math.min(...lens);
+    const others = lens.filter((_, i) => i !== q.answer);
+    ansSum += al;
+    distSum += others.reduce((a, b) => a + b, 0) / 3;
+    if (al === maxL && lens.filter((x) => x === maxL).length === 1) strictLongest += 1;
+    if (al === minL && lens.filter((x) => x === minL).length === 1) strictShortest += 1;
+  }
+  const ratio = ansSum / distSum;
+  assert.ok(
+    strictLongest <= QUESTIONS.length * 0.3,
+    `最长选项为答案的比例过高: ${strictLongest}/${QUESTIONS.length}`
+  );
+  assert.ok(
+    strictShortest <= QUESTIONS.length * 0.32,
+    `最短选项为答案的比例过高: ${strictShortest}/${QUESTIONS.length}`
+  );
+  assert.ok(ratio >= 0.94 && ratio <= 1.05, `答案/干扰项均长比失衡: ${ratio.toFixed(3)}`);
+});
+
 test('防重复选题：优先抽选近期未做过的同档平行题', () => {
   const pairAt645 = QUESTIONS.filter((q) => q.lexile === 645);
   assert.equal(pairAt645.length, 2);

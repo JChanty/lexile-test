@@ -95,7 +95,7 @@ export const LOW_QUESTIONS_B = [
     passage:
       'Ruby saved her coins. She bought a silver bike bell. She rode near the lake. She rang the bell twice. Then walkers stepped aside safely.',
     question: 'Why did Ruby ring her bell on the path?',
-    options: ['To call her cat home', 'To tell birds to sing', 'To buy fresh fruit', 'To warn people walking nearby'],
+    options: ['To call her cat home', 'To tell birds to sing', 'To buy fresh fruit', 'To warn walkers'],
     answer: 3,
     explanation: '她按两次车铃是为了提醒路上的行人安全避让。',
   },
@@ -106,7 +106,7 @@ export const LOW_QUESTIONS_B = [
     passage:
       'Ken peeked out at the night sky. The moon looked like a white banana. Ken grabbed his notebook fast. He drew its curved shape. He did not want to forget it.',
     question: 'Why did Ken draw the moon right away?',
-    options: ['So he would remember how it looked', 'Because his teacher hid his lamp', 'To make a map of his street', 'To show his dog a new trick'],
+    options: ['To remember its shape', 'Because his teacher hid his lamp', 'To make a map of his street', 'To show his dog a new trick'],
     answer: 0,
     explanation: '最后一句提到他怕忘记，所以趁着印象立刻画了下来。',
   },
@@ -128,7 +128,7 @@ export const LOW_QUESTIONS_B = [
     passage:
       'Jonah watered a tiny plant all summer. It grew beside the porch steps. Each week its stem got taller. By August, it bloomed bright yellow. It rose taller than Jonah’s shoulders.',
     question: 'How did the sunflower change over the summer?',
-    options: ['It turned completely blue.', 'It stopped growing in June.', 'It grew taller than Jonah’s shoulders.', 'It moved behind the porch.'],
+    options: ['It turned completely blue.', 'It stopped growing in June.', 'It grew past his shoulders.', 'It moved behind the porch.'],
     answer: 2,
     explanation: '到八月时，向日葵金黄的花盘已经长得比 Jonah 的肩膀还高了。',
   },
@@ -139,7 +139,7 @@ export const LOW_QUESTIONS_B = [
     passage:
       'Lights blinked in the old building. The elevator slowed to a stop. Mrs. Gomez pressed the alarm button. She stayed very calm. She told the boy a funny joke. Two minutes later, the doors opened.',
     question: 'Why did Mrs. Gomez tell a funny joke?',
-    options: ['She wanted to play music loudly.', 'She hoped to keep the boy calm while waiting.', 'She forgot which floor she lived on.', 'She needed to wake up the driver.'],
+    options: ['She wanted to play music loudly.', 'To keep the boy calm.', 'She forgot which floor she lived on.', 'She needed to wake up the driver.'],
     answer: 1,
     explanation: '电梯短暂停住时，她冷静按下求助键并讲笑话，帮助身边的男孩保持放松。',
   },
@@ -170,9 +170,9 @@ export const LOW_QUESTIONS_B = [
     lexile: 375,
     title: 'The Clay Bowl',
     passage:
-      'Priya used wet clay in art class. She shaped a small crooked bowl. It dried inside a warm kiln. Next, she painted tiny blue stars along the rim. Now her dad keeps paperclips inside it.',
-    question: 'What happens to the clay bowl after it dries in the kiln?',
-    options: ['Priya paints blue stars around its edge.', 'It melts into a pile of dust.', 'Her teacher throws it in the bin.', 'Priya fills it with garden soil.'],
+      'Priya used wet clay in art class. She made a small uneven bowl. It dried inside a warm oven. Next, she painted tiny blue stars along the edge. Now her dad keeps paperclips inside it.',
+    question: 'What happens to the clay bowl after it dries in the oven?',
+    options: ['She paints stars on it.', 'It melts into a pile of dust.', 'Her teacher throws it away.', 'Priya fills it with dirt.'],
     answer: 0,
     explanation: '文中明确写道 “after it dried in the warm kiln”，她在碗沿画上蓝色小星星。',
   },
@@ -203,9 +203,9 @@ export const LOW_QUESTIONS_B = [
     lexile: 420,
     title: 'Checking the Weather App',
     passage:
-      'Clara had soccer practice after school. She checked the morning forecast first. Dark rain clouds were coming by four. She packed a dry towel in her bag. She added extra socks too, in case the field turned soggy.',
+      'Clara had soccer practice after school. She checked the morning weather report. Dark rain clouds were coming by four. She packed a dry towel in her bag. She added extra socks too, in case the field got wet.',
     question: 'Why did Clara pack extra socks?',
-    options: ['She expected rain to soak the field during practice.', 'She planned to visit her grandmother after dinner.', 'Her shoes had broken the previous weekend.', 'She wanted to lend socks to her coach.'],
+    options: ['In case rain wet the field.', 'To visit her grandma later.', 'Her shoes broke last week.', 'To lend socks to her coach.'],
     answer: 0,
     explanation: '天气预报显示四点可能有雨，她担心场地变湿才多带了一双干袜子。',
   },
@@ -216,7 +216,7 @@ export const LOW_QUESTIONS_B = [
     passage:
       'Mateo’s old shirt had a big tear. His grandmother did not throw it all out. First, she snipped off every pearl button. She dropped them in a glass jar. Months later, a button fell off Mateo’s coat. She found a match in seconds.',
     question: 'What lesson does Mateo’s grandmother demonstrate?',
-    options: ['New coats never need any repairs.', 'Reusing small items can save trouble later.', 'Glass jars belong only in the kitchen.', 'Torn shirts should be buried outside.'],
+    options: ['New coats never need any repairs.', 'Saving small things helps later.', 'Glass jars belong only in the kitchen.', 'Torn shirts should be buried outside.'],
     answer: 1,
     explanation: '提前留存旧纽扣，在需要修补外套时立刻派上用场，体现物尽其用。',
   },
@@ -227,7 +227,7 @@ export const LOW_QUESTIONS_B = [
     passage:
       'Two robins built a nest on a corner. It sat behind a yellow traffic light. Drivers waiting at red lights saw twigs sticking out. City workers saw the chicks inside. They waited to clean the pole until the baby birds flew off.',
     question: 'Why did city workers delay cleaning the traffic light pole?',
-    options: ['They ran out of yellow paint.', 'The road was closed for winter snow.', 'They lost the tall ladder in a storm.', 'They wanted to protect the baby birds until they left.'],
+    options: ['They ran out of yellow paint.', 'The road closed for snow.', 'They lost the tall ladder.', 'To protect the baby birds.'],
     answer: 3,
     explanation: '工作人员等到雏鸟飞离后才清理灯杆，是为了保护小鸟。',
   },
@@ -238,7 +238,7 @@ export const LOW_QUESTIONS_B = [
     passage:
       'Pigeons flap loudly when they take off. Most owls are very different. They glide through dark woods almost silently. Soft fringes line the edges of their wings. These edges break up rushing air. That lets owls hear mice under dry leaves.',
     question: 'How do soft feather edges help owls while hunting?',
-    options: ['They hush wing noise so owls can hear prey better.', 'They turn dark feathers bright white at night.', 'They keep heavy raindrops off the owl’s beak.', 'They let owls swim swiftly beneath icy lakes.'],
+    options: ['To hush wing noise near mice.', 'To turn wings white at night.', 'To keep rain off the beak.', 'To swim under icy lakes.'],
     answer: 0,
     explanation: '翼羽边缘的柔软绒缘打散气流减少扇翅噪音，方便猫头鹰听清猎物动静。',
   },
@@ -247,9 +247,9 @@ export const LOW_QUESTIONS_B = [
     lexile: 480,
     title: 'The Sticky Zippers',
     passage:
-      'Sam’s jacket zipper got stuck each morning. It was hard to tug it up. His brother grabbed a regular pencil. He rubbed the tip along the metal teeth. Graphite inside the tip feels slippery. Suddenly, the zipper slid smoothly to the top.',
+      'Sam’s jacket zipper got stuck each morning. It was hard to pull it up. His brother took a regular pencil. He rubbed the tip on the metal teeth. The dark tip feels smooth and slick. Suddenly, the zipper slid smoothly to the top.',
     question: 'Why did rubbing a pencil help fix the stuck zipper?',
-    options: ['Wood shavings glued the cloth together.', 'Graphite reduced friction along the metal teeth.', 'Pencil paint warmed up the cold jacket.', 'Metal teeth melted when touched by lead.'],
+    options: ['Wood shavings glued cloth.', 'It made the teeth slide smoothly.', 'Pencil paint warmed the coat.', 'Metal teeth melted right away.'],
     answer: 1,
     explanation: '铅笔芯里的石墨质地滑腻（slippery），让金属拉链齿顺滑滑动。',
   },
@@ -260,7 +260,7 @@ export const LOW_QUESTIONS_B = [
     passage:
       'A small painted box stands by the park gate. Inside are paper packets of flower seeds. Any neighbor may take a packet to plant. At summer’s end, people drop off extra seeds. That keeps the box full for next spring.',
     question: 'How does the neighborhood seed box stay stocked year after year?',
-    options: ['A grocery store mails fresh boxes every Monday.', 'Park rangers lock the box from March to August.', 'Residents share leftover seeds they collect in late summer.', 'Children pay five dollars for each paper packet.'],
+    options: ['She expected a store box.', 'They lock it until June.', 'Neighbors refill extra seeds.', 'Kids pay for each packet.'],
     answer: 2,
     explanation: '邻居们在夏末把多收的种子放回盒子，让春天来时依旧充足。',
   },
@@ -271,7 +271,7 @@ export const LOW_QUESTIONS_B = [
     passage:
       'Iris brought forty shells home from the beach. She spread them on the dining table. First she lined them up by size. Then her sister suggested sorting by shape. Right away, Iris noticed three striped spirals. She had missed them before.',
     question: 'What did Iris discover when she grouped her shells by shape?',
-    options: ['Half of her shells were made of plastic.', 'Three patterned spiral shells stood out clearly.', 'The biggest shell was missing a piece.', 'Every shell came from the same river.'],
+    options: ['Half of her shells were made of plastic.', 'She found three spiral shells.', 'The biggest shell was missing a piece.', 'Every shell came from the same river.'],
     answer: 1,
     explanation: '按形状重新分类后，她发现了此前没注意到的三枚条纹螺旋贝壳。',
   },
@@ -282,7 +282,7 @@ export const LOW_QUESTIONS_B = [
     passage:
       'People often call pencil cores “lead.” Yet real lead is not used inside them. Factories stopped using it centuries ago. Instead, they mix smooth graphite and clay. Changing the mix makes marks darker or harder for artists.',
     question: 'What do pencil makers actually combine inside modern pencils?',
-    options: ['Melted glass and chalk', 'Soft rubber and copper wire', 'Graphite and clay', 'Real lead and charcoal oil'],
+    options: ['Melted glass and chalk', 'Soft rubber and wire', 'Graphite mixed with clay', 'Real lead and dark oil'],
     answer: 2,
     explanation: '现代铅笔芯由石墨与黏土混合烧制而成，而非真正的金属铅。',
   },
@@ -291,9 +291,9 @@ export const LOW_QUESTIONS_B = [
     lexile: 540,
     title: 'The Library Book Drop',
     passage:
-      'Hannah returned home after the library locked on Sunday. She slipped her mystery book through a silver wall slot. Inside the wall sits a padded chute. It slows every book down softly. Then each book lands safely in a rolling cart.',
+      'Hannah returned home after the library locked on Sunday. She slipped her story book through a silver wall slot. Inside the wall sits a soft slide. It slows every book down gently. Then each book lands safely in a rolling cart.',
     question: 'How does the library keep returned books from getting damaged?',
-    options: ['A clerk waits outside all night with a basket.', 'Readers must leave books beside the front bench.', 'Rainproof plastic bags seal every novel automatically.', 'A padded chute cushions the book’s fall into a cart.'],
+    options: ['A clerk waits outside all night.', 'Readers leave books by a bench.', 'Plastic bags seal every book.', 'A soft slide slows the drop.'],
     answer: 3,
     explanation: '墙内的软垫滑槽（padded chute）减缓书本下落速度，让它轻落在推车里。',
   },
@@ -304,7 +304,7 @@ export const LOW_QUESTIONS_B = [
     passage:
       'A narrow rope bridge crossed a shallow brook. It swayed slightly on the forest trail. Ben paused at the edge, unsure about the wobble. His dad gave him simple advice. Hold both ropes steady and look ahead, not down at the water.',
     question: 'What advice helped Ben cross the swaying bridge comfortably?',
-    options: ['Hold the side ropes and focus his gaze forward.', 'Sprint across as fast as possible with closed eyes.', 'Stare straight down at the rushing brook below.', 'Jump onto the middle planks from the rocky bank.'],
+    options: ['Hold ropes and look ahead.', 'Run fast with eyes shut.', 'Stare down at the water.', 'Jump to the middle board.'],
     answer: 0,
     explanation: '爸爸提醒他扶稳两侧绳索并往前看，不要低头盯着流动的溪水。',
   },

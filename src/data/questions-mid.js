@@ -7,7 +7,7 @@ export const MID_QUESTIONS = [
     passage:
       'Old stone bridges often use curved arches underneath. Heavy weight would otherwise press straight down on the middle. Instead, an arch spreads that force outward toward both riverbanks. This simple shape helps the whole bridge stay strong.',
     question: 'What is the main job of a bridge’s arch?',
-    options: ['To carry weight out toward the sides.', 'To give fish a shady place to swim.', 'To make the bridge cheaper to paint.', 'To stop boats from passing under it.'],
+    options: ['To carry weight to both sides.', 'To give fish shade to swim.', 'To make painting much cheaper.', 'To stop boats passing under.'],
     answer: 0,
     explanation: '拱形结构将中部承受的重量向两侧河岸分散（spreads that force outward）。',
   },
@@ -18,7 +18,7 @@ export const MID_QUESTIONS = [
     passage:
       'Every morning, Caleb rode his bike past the bakery. He delivered newspapers along Elm Street. One Tuesday he tried a shortcut through the muddy park to save five minutes. Instead, his tires spun in damp grass and made him ten minutes late.',
     question: 'What happened when Caleb took the shortcut?',
-    options: ['He saved half an hour.', 'He ended up arriving later than usual.', 'He lost all his newspapers.', 'He found a faster paved road.'],
+    options: ['He saved half an hour easily.', 'He arrived later than usual.', 'He lost all of his newspapers.', 'He found a faster paved road.'],
     answer: 1,
     explanation: '原本想省五分钟，结果车轮陷进湿草地打滑，反而迟到了十分钟。',
   },
@@ -29,7 +29,7 @@ export const MID_QUESTIONS = [
     passage:
       'Emperor penguins live in one of Earth’s coldest places. They spend winter standing on thick sea ice. Beneath tightly packed feathers sits a layer of fat that traps heat. Large groups also huddle shoulder to shoulder to block biting winds.',
     question: 'Why do penguins stand close together in big groups?',
-    options: ['To hide eggs from flying eagles.', 'To practice swimming faster.', 'To shield one another from cold wind.', 'To scare away seals near the shore.'],
+    options: ['To hide eggs from hungry eagles.', 'To practice swimming in cold seas.', 'To shield one another from cold wind.', 'To scare away seals by the shore.'],
     answer: 2,
     explanation: '成群挤在一起（huddle shoulder to shoulder）是为了抵御刺骨寒风。',
   },
@@ -40,7 +40,7 @@ export const MID_QUESTIONS = [
     passage:
       'Every Sunday, the town square turned into a noisy market. At noon, the old tower clock rang twelve times. Farmers then lowered prices on leftover vegetables. Late shoppers sometimes paid half as much. Still, the best tomatoes were usually gone by then.',
     question: 'What trade-off did late shoppers face?',
-    options: ['They got fresher fruit but waited longer.', 'They paid higher prices to skip the crowd.', 'They helped farmers pack up their carts.', 'They spent less money but had fewer good choices.'],
+    options: ['Fresher fruit, longer wait.', 'Higher prices, smaller crowd.', 'They helped pack up the carts.', 'Lower prices, fewer good picks.'],
     answer: 3,
     explanation: '晚来的顾客能以更低价格买到剩余蔬菜，但最好的西红柿往往已卖完。',
   },
@@ -51,7 +51,7 @@ export const MID_QUESTIONS = [
     passage:
       'Long ago, electric bulbs did not brighten the coast. Lighthouse keepers climbed winding stairs each night to trim oil lamps. They also wrote weather notes inside heavy leather journals. Those notes helped future sailors spot which months brought sudden fog and dangerous waves.',
     question: 'Why were the keepers’ weather notes useful to sailors?',
-    options: ['They revealed seasonal patterns of fog and rough seas.', 'They listed the lowest prices for ship timber.', 'They taught crews how to repair torn sails.', 'They showed where buried treasure sat underwater.'],
+    options: ['It showed fog and rough-sea months.', 'It listed cheap prices for ship wood.', 'It taught crews to fix torn sails.', 'It mapped hidden treasure underwater.'],
     answer: 0,
     explanation: '航海日志让后来的水手了解哪些月份容易出现浓雾和巨浪。',
   },
@@ -62,7 +62,7 @@ export const MID_QUESTIONS = [
     passage:
       'Elena practiced her flute solo for weeks before the outdoor concert. Right as families spread blankets, thunder rumbled overhead. Everyone hurried into the wooden gym instead. The echoes sounded slightly louder indoors. Even so, the applause felt even warmer than she expected.',
     question: 'How did the storm change Elena’s performance?',
-    options: ['It forced her to cancel the solo.', 'It moved the concert inside with stronger echoes.', 'It made the audience leave early.', 'It broke her flute before she began.'],
+    options: ['It forced her to cancel the solo.', 'It moved the show into the gym.', 'It made everyone go home early.', 'It broke her flute before playing.'],
     answer: 1,
     explanation: '雷雨使音乐会改到室内体育馆举行，回声更响但掌声依然热烈。',
   },
@@ -73,7 +73,7 @@ export const MID_QUESTIONS = [
     passage:
       'The fennec fox is no bigger than a house cat. Yet its ears stretch nearly six inches long. Those oversized ears catch faint sounds of insects under the sand. They do more than hear well, though. Blood flowing close to the thin skin releases extra body heat into dry desert air.',
     question: 'Besides hearing well, how do a fennec fox’s large ears help it survive?',
-    options: ['They store rainwater during dry months.', 'They block blowing sand from its eyes.', 'They let the fox cool down in hot weather.', 'They help it leap farther across dunes.'],
+    options: ['They store rain for dry months.', 'They keep sand off its eyes.', 'They release extra body heat.', 'They help it leap over dunes.'],
     answer: 2,
     explanation: '薄耳廓贴近皮表的血流能将多余体温散入空气中，起到散热降温作用。',
   },
@@ -84,7 +84,7 @@ export const MID_QUESTIONS = [
     passage:
       'A honeybee sometimes discovers a field rich with blossoms. It flies back to the dark hive right away. Inside, it performs a special figure-eight dance. The angle of the middle run shows the flowers’ direction relative to the sun. Its length tells nestmates roughly how far away they sit.',
     question: 'What information does the honeybee’s dance communicate?',
-    options: ['The height of the tallest tree nearby.', 'How much rain will fall the next day.', 'Which bees should leave the colony forever.', 'Where and how far away good flowers are located.'],
+    options: ['How tall the nearest pine tree is.', 'How much rain will fall tomorrow.', 'Which bees must leave the old hive.', 'Where and how far flowers are.'],
     answer: 3,
     explanation: '舞动角度表示相对太阳的方向，中间直线段的长度表示距离。',
   },
@@ -95,7 +95,7 @@ export const MID_QUESTIONS = [
     passage:
       'Scientists study fallen pine trees to estimate their age. They inspect the rings across the stump to learn about past weather too. Wide rings usually mark wet, mild years when growth came easily. Narrow, tightly packed rings often record long droughts or unusually cold summers.',
     question: 'What does a cluster of very narrow tree rings suggest?',
-    options: ['The tree experienced harsh, dry, or cold seasons.', 'The tree grew faster than neighboring plants.', 'Insects planted the seed twice.', 'The forest flooded every spring.'],
+    options: ['Dry, cold, or hard growing years.', 'Fast growth compared to nearby trees.', 'Insects planted the same seed twice.', 'Flooding came in every wet spring.'],
     answer: 0,
     explanation: '窄而密集的年轮往往记录了干旱或异常寒冷导致生长缓慢的年份。',
   },
@@ -106,7 +106,7 @@ export const MID_QUESTIONS = [
     passage:
       'Daniel lost his first two chess matches and wanted to quit the club. His coach did not tell him simply to play harder. Instead, she asked him to replay each game carefully. He wrote down the exact moment he rushed a move. By term’s end, his mistakes stopped repeating.',
     question: 'What is the main lesson of the passage?',
-    options: ['Winning every game is the only way to enjoy chess.', 'Reviewing errors carefully leads to steady improvement.', 'Playing faster helps surprise stronger opponents.', 'New club members should avoid practicing with coaches.'],
+    options: ['Winning every match is all that counts.', 'Reviewing errors brings steady progress.', 'Playing fast always surprises rivals.', 'New members should skip coach help.'],
     answer: 1,
     explanation: '教练引导他复盘并记录仓促落子的瞬间，之后同类失误不再重复。',
   },
@@ -117,7 +117,7 @@ export const MID_QUESTIONS = [
     passage:
       'In a few deserts worldwide, tall dunes seem to sing. Hikers sliding down the slope hear a low, booming hum like a distant cello. Scientists say the sound comes from millions of dry, rounded grains. When matching grains rub together at once, the shifting dune acts like a giant natural speaker.',
     question: 'What causes certain sand dunes to produce a humming sound?',
-    options: ['Hidden rivers rushing inside solid rock.', 'Airplanes flying closely over the valley.', 'Uniform dry sand grains sliding against one another.', 'Deep holes carved by desert lizards.'],
+    options: ['Hidden rivers rushing inside rock.', 'Airplanes flying low over the valley.', 'Matching dry sand grains rubbing.', 'Deep holes dug by desert lizards.'],
     answer: 2,
     explanation: '大小相近的干燥圆形沙粒同时摩擦滑落，形成类似共鸣扬声器的低鸣。',
   },
@@ -128,7 +128,7 @@ export const MID_QUESTIONS = [
     passage:
       'Tossing plastic bottles in the recycling bin helps only if they are empty and clean. Suppose leftover soda spills onto paper inside a sorting truck. Whole bundles of reusable cardboard can become too stained to process. In the end, they get buried in a landfill after all.',
     question: 'Why does the author encourage rinsing bottles before recycling them?',
-    options: ['Clean bottles melt into glass windows.', 'Dirty trucks refuse to drive on highways.', 'Cardboard absorbs plastic when left outdoors.', 'Food residue can ruin other recyclable items nearby.'],
+    options: ['Clean bottles melt into clear glass.', 'Dirty trucks avoid busy highways.', 'Cardboard turns to plastic outside.', 'Leftover soda ruins nearby paper.'],
     answer: 3,
     explanation: '残留饮料弄脏纸板后，整捆原本可回收的纸张也会沦为垃圾填埋。',
   },
@@ -139,7 +139,7 @@ export const MID_QUESTIONS = [
     passage:
       'Long before refrigerators existed, salt was one of the world’s most valuable goods. It kept meat and fish from spoiling during long winters. Entire trade routes across deserts and mountains grew around salt caravans. Some towns even collected taxes in sacks of salt.',
     question: 'Why was salt so valuable in ancient trade networks?',
-    options: ['It allowed people to preserve food for later use.', 'It was rare to find anywhere near oceans.', 'It was the lightest material for building roads.', 'It could be melted down to make coins.'],
+    options: ['It kept winter food fresh.', 'It was rare near any ocean.', 'It helped build stone roads.', 'It melted into shiny coins.'],
     answer: 0,
     explanation: '在没有冰箱的年代，盐能防止肉和鱼腐坏（kept meat and fish from spoiling）。',
   },
@@ -150,7 +150,7 @@ export const MID_QUESTIONS = [
     passage:
       'Once a month, volunteers turn the community hall into a free repair café. Neighbors bring wobbly chairs, silent lamps, and torn coats. Helpers do not fix items behind a curtain. Instead, they invite owners to watch and turn the screwdriver themselves. Broken gadgets become shared lessons.',
     question: 'What sets the repair café apart from a typical repair shop?',
-    options: ['It charges double for old furniture.', 'It teaches visitors how to mend things alongside volunteers.', 'It only accepts brand-new electronic devices.', 'It requires customers to wait several months.'],
+    options: ['It charges twice as much for chairs.', 'Visitors learn to mend things too.', 'It fixes only brand-new phones.', 'Customers wait for many months.'],
     answer: 1,
     explanation: '志愿者邀请物主在旁观看并亲自动手，让维修变成共同学习的体验。',
   },
@@ -161,7 +161,7 @@ export const MID_QUESTIONS = [
     passage:
       'Each autumn, tiny songbirds fly thousands of miles to warmer grounds. They travel without pausing for directions. Scientists found that they rely on multiple backup tools. They track the shifting sun and familiar star patterns after dark. They even sense Earth’s faint magnetic field.',
     question: 'What does the passage emphasize about songbirds’ navigation?',
-    options: ['They depend exclusively on city streetlights.', 'They memorize every single highway below them.', 'They combine several natural cues as backups.', 'They simply follow warmer ocean currents.'],
+    options: ['They rely only on bright streetlights.', 'They learn every highway below them.', 'They use several natural cues together.', 'They follow warm ocean winds south.'],
     answer: 2,
     explanation: '鸣禽结合太阳位置、星座图案和地磁场等多种线索互为备份导航。',
   },
@@ -170,9 +170,9 @@ export const MID_QUESTIONS = [
     lexile: 795,
     title: 'Why Bread Rises',
     passage:
-      'Bakers mix yeast into flour and warm water. Right away, these microscopic fungi feed on simple sugars in the dough. As they feed, they release tiny bubbles of carbon dioxide. Stretchy strands of gluten trap this gas like minute balloons. That trapped gas makes the loaf expand before baking.',
+      'Bakers mix yeast into flour and warm water. Right away, these tiny living cells feed on sugars in the dough. As they feed, they release small bubbles of carbon dioxide. Stretchy gluten strands trap this gas like tiny balloons. That trapped gas makes the loaf expand before baking.',
     question: 'What role does gluten play when bread rises?',
-    options: ['It turns warm water directly into sugar.', 'It kills yeast once the dough turns brown.', 'It creates carbon dioxide by itself.', 'It holds the escaping gas inside the dough.'],
+    options: ['It turns warm water into sweet sugar.', 'It stops yeast when bread turns brown.', 'It produces carbon dioxide alone.', 'It traps the gas inside the dough.'],
     answer: 3,
     explanation: '面筋蛋白形成的弹性网络像小气球一样锁住二氧化碳气体。',
   },
@@ -181,9 +181,9 @@ export const MID_QUESTIONS = [
     lexile: 810,
     title: 'The Quiet Advantage of Boredom',
     passage:
-      'Whenever a spare minute appears, most people reach for a phone to fill the silence. Yet psychologists note real value in brief stretches of unfocused daydreaming. Those quiet pauses let the brain connect distant memories. They often spark answers to problems that resisted direct focus earlier.',
+      'Whenever a spare minute appears, most people reach for a phone to fill the silence. Yet brain scientists see real value in short breaks of quiet daydreaming. Those calm pauses let the mind link distant memories. They often spark answers to problems that blocked sharp focus earlier.',
     question: 'According to the passage, why can short moments of boredom be useful?',
-    options: ['They give the mind space to form creative connections.', 'They help people memorize phone numbers faster.', 'They reduce the amount of sleep required at night.', 'They eliminate the need to learn new facts.'],
+    options: ['They let the mind form new links.', 'They help people recall phone numbers.', 'They cut the sleep needed at night.', 'They remove any need to learn facts.'],
     answer: 0,
     explanation: '短暂发呆走神让大脑连接分散的记忆，常能激发出意想不到的解题灵感。',
   },
@@ -194,7 +194,7 @@ export const MID_QUESTIONS = [
     passage:
       'Centuries before Europe printed banknotes, Chinese merchants grew tired of hauling heavy copper coins across provinces. Instead, they left metal wealth with trusted shops. In return, they received lightweight stamped receipts. Those early promises of value slowly evolved into official paper currency.',
     question: 'What practical problem inspired early paper receipts in China?',
-    options: ['Metal coins rusted within a single week.', 'Carrying bulky coins over long distances was inconvenient.', 'Paper lasted longer than iron in heavy rain.', 'Travelers preferred collecting ink stamps as art.'],
+    options: ['Metal coins rusted inside one week.', 'Hauling heavy coins was hard work.', 'Paper beat iron during heavy rain.', 'People loved ink stamps as art.'],
     answer: 1,
     explanation: '跨省携带沉重的铜钱串非常不便，才催生了轻量化的存取凭证。',
   },
@@ -203,9 +203,9 @@ export const MID_QUESTIONS = [
     lexile: 840,
     title: 'The Early Bench',
     passage:
-      'Every Tuesday before the clinic opened, Mrs. Patel brought folded newspapers and straightened chairs in the waiting room. When a new receptionist asked why she never booked an appointment, Mrs. Patel laughed softly. “People arrive anxious, and a neat room reminds them someone expects them.”',
+      'Every Tuesday before the clinic opened, Mrs. Patel brought folded papers and straightened chairs in the waiting room. When a new desk worker asked why she never booked a visit, Mrs. Patel laughed softly. “People arrive worried, and a neat room reminds them someone expects them.”',
     question: 'What motivates Mrs. Patel to visit the clinic every Tuesday?',
-    options: ['She is hoping to get a shorter wait time for herself.', 'She is paid by the town to deliver newspapers.', 'She wants to make nervous patients feel welcomed.', 'She plans to apply for the receptionist position.'],
+    options: ['She hopes for a shorter wait time.', 'The town pays her to bring papers.', 'To help worried visitors feel welcome.', 'She plans to apply for the desk job.'],
     answer: 2,
     explanation: '她说病人们来时很焦虑，整洁的房间能让他们感到被期待和照顾。',
   },
@@ -216,7 +216,7 @@ export const MID_QUESTIONS = [
     passage:
       'Biologists tracked surprising changes after wolves returned to Yellowstone Park. Those shifts reached far beyond elk numbers. Grazing herds stopped lingering inside narrow river valleys. Young willow and aspen trees then recovered along the banks. Their roots slowed erosion and shaded cooler streams for beavers, birds, and trout.',
     question: 'What unexpected result followed the wolves’ return to the park?',
-    options: ['Every elk permanently moved out of the forest.', 'River water grew noticeably warmer and shallower.', 'Aspen trees disappeared from the valley floors.', 'Riverside plants and several other species gradually thrived.'],
+    options: ['All elk left the whole park forever.', 'River water turned warm and shallow.', 'Aspen trees vanished from valleys.', 'Stream plants and wildlife recovered.'],
     answer: 3,
     explanation: '食草动物避开河谷后，河岸柳树与白杨得以恢复，进而惠及河狸、鸟类与鳟鱼。',
   },
@@ -225,9 +225,9 @@ export const MID_QUESTIONS = [
     lexile: 870,
     title: 'Glass That Bends Light',
     passage:
-      'Fiber-optic cables carry emails and video across entire oceans. Each cable contains strands of pure glass no thicker than a hair. Instead of pushing electricity through copper, transmitters fire rapid laser pulses. Those pulses bounce along the glass’s inner wall. Remarkably little strength is lost over thousands of miles.',
+      'Fiber cables carry emails and video across entire oceans. Each cable holds strands of pure glass no thicker than a hair. Instead of sending power through copper, senders fire quick light pulses. Those pulses bounce along the inner glass wall. Very little signal fades over thousands of miles.',
     question: 'How do fiber-optic cables carry signals across long distances?',
-    options: ['By bouncing pulses of light inside thin glass strands.', 'By pushing pressurized air through wide copper tubes.', 'By reflecting radio waves off floating icebergs.', 'By heating metal coils along the ocean surface.'],
+    options: ['Light pulses bounce inside thin glass.', 'Pressurized air pushes through copper.', 'Radio waves bounce off sea icebergs.', 'Metal coils warm the ocean surface.'],
     answer: 0,
     explanation: '激光脉冲在极细玻璃丝内壁反复反射传输，长距离衰减极小。',
   },
@@ -236,9 +236,9 @@ export const MID_QUESTIONS = [
     lexile: 885,
     title: 'Heat Between the Buildings',
     passage:
-      'Asphalt roads and concrete towers absorb far more sunlight than trees and grass. After sunset, dense cities therefore stay several degrees warmer than nearby countryside. Urban planners try to ease this “heat island” effect. They paint roofs pale colors, add street trees, and build pocket parks that cool air through evaporation.',
+      'Dark roads and concrete towers soak up far more sun than trees and grass. After sunset, crowded cities stay several degrees warmer than nearby countryside. City planners try to ease this “heat island” effect. They paint roofs pale, plant street trees, and add small parks that cool air as water dries.',
     question: 'Which approach directly reduces the heat island effect described in the text?',
-    options: ['Replacing small parks with wide asphalt roads.', 'Planting more trees and brightening roof surfaces.', 'Turning off street lamps immediately after sunset.', 'Building taller concrete towers closer together.'],
+    options: ['Replacing small parks with wide roads.', 'Adding trees and paler roof colors.', 'Turning off street lamps at sunset.', 'Packing taller concrete towers closer.'],
     answer: 1,
     explanation: '文中明确提到浅色屋顶、行道树和口袋公园有助于缓解热岛效应。',
   },
@@ -247,9 +247,9 @@ export const MID_QUESTIONS = [
     lexile: 900,
     title: 'The Power of Spacing Practice',
     passage:
-      'Students cramming for an exam often reread a chapter three times in one evening. They usually feel confident right afterward. However, cognitive experiments reveal a better pattern: space shorter study sessions across several days. That forces the brain to pull ideas from memory repeatedly, yielding far stronger recall weeks later.',
+      'Students cramming for a test often reread one chapter three times in a single night. They usually feel confident right afterward. Brain studies show a stronger habit: spread short study sessions over several days. That forces the mind to recall facts repeatedly, leading to lasting memory weeks later.',
     question: 'Why does spaced practice usually outperform cramming?',
-    options: ['It allows students to skip difficult chapters completely.', 'It requires reading the textbook only once a year.', 'Repeatedly pulling knowledge from memory strengthens long-term retention.', 'It guarantees high scores without paying attention in class.'],
+    options: ['It skips hard chapters completely.', 'It uses a textbook once per year.', 'Repeated recall builds lasting memory.', 'It promises high scores with zero focus.'],
     answer: 2,
     explanation: '分散学习迫使大脑反复主动提取记忆，从而形成更持久的保持效果。',
   },
@@ -260,7 +260,7 @@ export const MID_QUESTIONS = [
     passage:
       'Coastal towns plan daily work differently from inland communities. Tides shift roughly fifty minutes later each day, so no fixed sunrise schedule lasts long. Harbor captains check lunar tables carefully before leaving dock. They time heavy cargo departures for high water, when ships clear hidden sandbars safely.',
     question: 'Why can’t harbor crews rely on the same fixed departure time every day?',
-    options: ['Cargo prices change only at midnight.', 'Ocean winds blow strictly eastward every Friday.', 'Compasses stop pointing north after sunset.', 'High tide arrives later each day, shifting safe sailing windows.'],
+    options: ['Cargo prices change only at midnight.', 'Ocean winds blow east every Friday.', 'Compasses fail right after sunset.', 'High tides shift later each day.'],
     answer: 3,
     explanation: '潮汐每天推迟约五十分钟，高水位安全出港窗口随之移动。',
   },
@@ -271,7 +271,7 @@ export const MID_QUESTIONS = [
     passage:
       'Optical illusions do not prove that human vision is broken. Rather, they show how efficiently the brain makes educated guesses. Processing every single ray of light from scratch would be far too slow. Instead, the brain relies on past experience—like assuming shadows signal depth—even when flat drawings trick those shortcuts.',
     question: 'According to the author, what do optical illusions mainly show about the brain?',
-    options: ['It uses helpful shortcuts that can occasionally misfire.', 'It ignores light until someone memorizes a drawing.', 'It functions poorly when viewing flat surfaces.', 'It works slower than a digital camera in dim light.'],
+    options: ['Smart shortcuts that can miss.', 'It ignores light until memorized.', 'It fails when looking at flat art.', 'It runs slower than a dim camera.'],
     answer: 0,
     explanation: '错觉并非视觉故障，而是大脑依靠过往经验采用的高效捷径在平面图上“失算”了。',
   },
@@ -282,7 +282,7 @@ export const MID_QUESTIONS = [
     passage:
       'City engineers first raised narrow ridges across quiet residential streets to slow speeding drivers. They simply wanted to stop cars from using those blocks as shortcuts. Follow-up surveys soon uncovered an unexpected bonus. Once traffic dropped below twenty miles per hour, more neighbors walked dogs, chatted, and let children bike along the curb.',
     question: 'What secondary outcome did engineers observe after installing speed bumps?',
-    options: ['Drivers abandoned cars for trains overnight.', 'Residents used the street more actively as a shared social space.', 'Noise levels doubled during late afternoons.', 'Local stores stopped receiving delivery vans.'],
+    options: ['Drivers ditched cars for trains.', 'More people used the street together.', 'Street noise doubled every afternoon.', 'Local stores lost delivery vans.'],
     answer: 1,
     explanation: '车速降下来后，更多居民开始在街道上遛狗、寒暄和让孩子骑车。',
   },
@@ -291,9 +291,9 @@ export const MID_QUESTIONS = [
     lexile: 960,
     title: 'Reading the Ancient Carbon',
     passage:
-      'As glaciers form, falling snow traps tiny bubbles of ancient air inside compressed ice layers. Climatologists drill deep cylindrical cores in Antarctica to study those pockets. The bubbles hold direct samples of Earth’s atmosphere from hundreds of thousands of years ago. They reveal how tightly past temperature swings tracked shifts in carbon dioxide.',
+      'As glaciers form, falling snow traps tiny bubbles of ancient air inside packed ice layers. Polar scientists drill deep round cores in Antarctica to study those pockets. The bubbles hold direct samples of Earth’s air from hundreds of thousands of years ago. They reveal how tightly past warmth tracked carbon dioxide.',
     question: 'Why are Antarctic ice cores so valuable to climate scientists?',
-    options: ['They contain fossilized bones from tropical forests.', 'They predict exact rainfall for individual weekends.', 'They preserve direct samples of prehistoric air inside bubbles.', 'They produce clean electricity when melted rapidly.'],
+    options: ['They hold bones from warm forests.', 'They predict rain for next weekend.', 'They trap samples of ancient air.', 'They yield power when melted fast.'],
     answer: 2,
     explanation: '深层冰芯中封闭的气泡保存了数十万年前地球大气的直接样本。',
   },
@@ -302,9 +302,9 @@ export const MID_QUESTIONS = [
     lexile: 975,
     title: 'A Map That Distorts to Clarify',
     passage:
-      'Subway maps rarely draw railway lines to true geographic scale. Real proportions would cram crowded downtown stations together until transfers became unreadable. Instead, designers intentionally stretch the center and simplify winding curves into clean angles. Diagram makers trade geographic accuracy for instant legibility during a rushed daily commute.',
+      'Subway maps rarely draw rail lines to true scale on paper. Exact scale would pack downtown stops together until transfers got unreadable. Instead, map makers stretch the center and turn messy curves into clean angles. They trade strict map scale for fast reading during a busy commute.',
     question: 'Why do subway map designers sacrifice strict geographic accuracy?',
-    options: ['To hide stations that are temporarily closed.', 'To make printed posters cheaper to laminate.', 'To discourage tourists from walking downtown.', 'To make routes and transfers faster for passengers to read.'],
+    options: ['To hide stations closed for repairs.', 'To make posters cheaper to laminate.', 'To keep tourists out of downtown.', 'So riders read routes much faster.'],
     answer: 3,
     explanation: '刻意拉伸中心区域并简化弯道，是为了换取通勤时的一目了然。',
   },

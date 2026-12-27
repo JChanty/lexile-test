@@ -7,7 +7,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Ben has a big blue cup. Cold milk is in the cup. He uses a red straw. Ben drinks it. He smiles.',
     question: 'What color is the cup?',
-    options: ['Blue', 'Red', 'White', 'Green'],
+    options: ['Blue', 'Yellow', 'Purple', 'Green'],
     answer: 0,
     explanation: '首句明确提到 “a big blue cup”，红色的是吸管。',
   },
@@ -18,7 +18,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Two yellow ducks swim here. They are in the pond. A girl throws bread. The ducks splash fast. They eat every bit.',
     question: 'Where are the ducks?',
-    options: ['In a tree', 'In the pond', 'On a bus', 'Inside a box'],
+    options: ['In a tall tree', 'In the pond', 'On a yellow bus', 'Inside a big box'],
     answer: 1,
     explanation: '第一句说明两只小黄鸭正在池塘里游泳。',
   },
@@ -29,7 +29,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Tom has a gray cat. It likes the warm sun. It sits on the rug. It curls into a ball. It sleeps each afternoon.',
     question: 'What does the cat do in the afternoon?',
-    options: ['It chases birds.', 'It drinks juice.', 'It sleeps on the rug.', 'It runs outside.'],
+    options: ['It chases small birds.', 'It drinks sweet juice.', 'It sleeps on the rug.', 'It runs out the back door.'],
     answer: 2,
     explanation: '猫喜欢地毯上温暖的阳光，每天下午蜷成一团睡两个小时。',
   },
@@ -40,7 +40,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Mom bought five red apples. She washed three apples. They went in a bowl. She saved two apples for lunch tomorrow.',
     question: 'How many apples did Mom save for tomorrow?',
-    options: ['Five', 'Four', 'Three', 'Two'],
+    options: ['Five apples', 'Four apples', 'Three apples', 'Two apples'],
     answer: 3,
     explanation: '最后一句明确写出 “saved two apples for lunch tomorrow”。',
   },
@@ -51,7 +51,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Sam went to the park. It was a windy day. He held his red kite. He ran down the hill. Soon the kite flew high.',
     question: 'Why did the kite fly so high?',
-    options: ['It was raining hard.', 'The wind was blowing.', 'Sam climbed a tall tree.', 'His friend pushed it up.'],
+    options: ['It was raining hard.', 'The wind blew steadily.', 'Sam climbed a tall oak.', 'His friend threw it up.'],
     answer: 1,
     explanation: '那天刮着风（windy day），Sam 跑下山坡后风筝就飞高了。',
   },
@@ -62,7 +62,7 @@ export const LOW_QUESTIONS = [
     passage:
       'It snowed all night. Nina went out to play. She wore her green hat. She wore red gloves too. Her hands stayed warm.',
     question: 'What kept Nina’s hands warm?',
-    options: ['Her red gloves', 'Her green hat', 'A warm cup', 'Her new boots'],
+    options: ['Her red gloves', 'Her thick green hat', 'A warm cup of tea', 'Her new winter boots'],
     answer: 0,
     explanation: 'Nina 戴上了红手套，所以手整个早上都很暖和。',
   },
@@ -73,7 +73,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Mr. Lin opens his bakery at six. First, he bakes warm bread. Next, he sets fruit tarts by the window. By seven, the street smells sweet.',
     question: 'What does Mr. Lin do right after baking the bread?',
-    options: ['He closes the shop.', 'He cleans the floor.', 'He puts fruit tarts by the window.', 'He walks down the street.'],
+    options: ['He closes the door.', 'He sweeps the floor.', 'He sets fruit tarts out.', 'He walks home.'],
     answer: 2,
     explanation: '文中用 First... Next... 说明烤完面包后把水果塔摆在窗边。',
   },
@@ -84,7 +84,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Eli made a tiny paper boat. He set it on the stream. The slow water moved the boat. It went under a wooden bridge.',
     question: 'What happened after Eli placed the boat on the stream?',
-    options: ['It tore right away.', 'It sank in the mud.', 'A bird carried it off.', 'It floated under a bridge.'],
+    options: ['It tore in two right away.', 'It sank deep into the mud.', 'A bird carried it far away.', 'It went under a bridge.'],
     answer: 3,
     explanation: '缓慢的水流把纸船带到了木桥下面。',
   },
@@ -95,7 +95,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Maya got a new puppy named Coco. On night one, Coco hid. He sat under the sofa. Everything felt strange to him. Maya spoke softly. Soon Coco came out.',
     question: 'Why did Coco hide under the sofa?',
-    options: ['The new home felt unfamiliar.', 'He wanted to play a game.', 'He was looking for a bone.', 'Maya yelled at him.'],
+    options: ['The new home felt strange.', 'He wanted to play a game.', 'He looked for a tasty bone.', 'Maya yelled from the hall.'],
     answer: 0,
     explanation: '因为一切都觉得陌生（everything felt strange），小狗躲在了沙发下。',
   },
@@ -106,7 +106,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Jude looked for his yellow pencil. He checked his desk first. It was not there. Then he looked under his math book. He laughed right away. It sat beside his ruler.',
     question: 'Where did Jude finally find his pencil?',
-    options: ['Inside his backpack', 'Under his math book', 'On the teacher’s chair', 'Outside the classroom'],
+    options: ['Inside his blue backpack', 'Right under his math book', 'On the teacher’s tall chair', 'Outside the classroom door'],
     answer: 1,
     explanation: '他在翻开的数学书下面找到了那支黄色铅笔。',
   },
@@ -117,7 +117,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Grace feeds her fish at seven. She shakes food into the tank. Three orange fish swim up fast. Grace counts them slowly. She wants every fish to eat.',
     question: 'Why does Grace count the fish as they eat?',
-    options: ['She wants to sell them.', 'She forgets their colors.', 'She wants to be sure all of them get food.', 'She is training them to jump high.'],
+    options: ['She wants to sell them.', 'She forgets their colors.', 'To be sure every fish eats.', 'She teaches them to jump.'],
     answer: 2,
     explanation: '最后一句说明她数数是为了确认每条鱼都吃到了食物。',
   },
@@ -128,7 +128,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Rain fell on Mia at the bus stop. She had no umbrella. She stood under the small roof. Big puddles grew fast. The yellow bus came. She shook her jacket before climbing in.',
     question: 'What can you tell about Mia from the last sentence?',
-    options: ['She forgot her bus ticket.', 'She decided to walk home.', 'She was angry at the driver.', 'She tried not to bring water onto the bus.'],
+    options: ['She forgot her bus ticket.', 'She chose to walk home.', 'She felt mad at the driver.', 'She shook off rainwater.'],
     answer: 3,
     explanation: '她上车前抖了抖外套，是不想把雨水带进车厢。',
   },
@@ -139,7 +139,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Dad and Nora painted the fence white. They started on Saturday morning. They worked in the yard. Soon the sun was high in the sky. Then they drank cold lemonade. Their work looked neat.',
     question: 'When did Dad and Nora finish painting?',
-    options: ['Around midday', 'Late at night', 'Early before sunrise', 'On Sunday evening'],
+    options: ['Around noon in the yard', 'Late at night in the dark', 'Early before the sun rose', 'Late on Sunday evening'],
     answer: 0,
     explanation: '太阳高挂在天空（high in the sky）说明接近中午。',
   },
@@ -150,7 +150,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Leo planted three bean seeds. He put them in a plastic cup. It had damp soil inside. He set the cup on a sunny kitchen shelf. A week later, thin green shoots grew. They turned toward the bright window.',
     question: 'Why did Leo put the cup on the kitchen shelf?',
-    options: ['To keep the seeds cold.', 'So the seeds could get sunlight.', 'Because there was no soil outside.', 'To hide the cup from his dog.'],
+    options: ['To keep the bean seeds cold.', 'So the seeds got sunlight.', 'No soil was found outside.', 'To hide the cup from his dog.'],
     answer: 1,
     explanation: '厨房窗台阳光充足，豆芽也朝亮窗生长。',
   },
@@ -161,7 +161,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Kai wore heavy boots on his hike. The rocky path was steep. Soon his family returned to the cabin. His feet felt tired. He switched into soft slippers. Then he sat on the couch.',
     question: 'Why did Kai switch to slippers?',
-    options: ['His boots were lost on the trail.', 'He needed to hike again.', 'He wanted his tired feet to feel comfortable.', 'He was going swimming.'],
+    options: ['His boots were lost outside.', 'He had to hike back uphill.', 'His tired feet needed rest.', 'He planned to go swimming.'],
     answer: 2,
     explanation: '徒步回来脚累了，所以换成软拖鞋放松。',
   },
@@ -172,7 +172,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Mom left for work early. She taped a blue note on the fridge. It listed two chores for Ava. First, feed the rabbit. Next, finish spelling before dinner. Ava read the note twice. She checked off each chore.',
     question: 'How did Ava use the blue note?',
-    options: ['She drew a rabbit on it.', 'She threw it away unread.', 'She hid it from her brother.', 'She used it as a checklist for her tasks.'],
+    options: ['She drew a rabbit on it.', 'She threw it in the trash.', 'She hid it behind a cup.', 'She used it as a checklist.'],
     answer: 3,
     explanation: '最后一句说她读了两遍并逐项打勾（checked off each chore）。',
   },
@@ -194,7 +194,7 @@ export const LOW_QUESTIONS = [
     passage:
       'The first snow fell outside. Anna grabbed her boots from the closet. She pushed one foot inside. Her toes pressed hard against the front. Mom smiled. She handed Anna a bigger pair.',
     question: 'What happened to Anna’s old boots?',
-    options: ['They were covered in mud.', 'Anna had grown out of them.', 'They had a hole in the side.', 'Her sister borrowed them.'],
+    options: ['They were covered in mud.', 'Anna had grown out of them.', 'They had a hole on one side.', 'Her sister borrowed the pair.'],
     answer: 1,
     explanation: '脚趾紧顶鞋头，妈妈递给她更大一双，说明旧靴子穿小了。',
   },
@@ -205,7 +205,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Every fall, squirrels gather acorns from oak trees. They bury the nuts in soft dirt. They use dozens of spots across the yard. That way, they have food waiting in cold winter months.',
     question: 'Why do squirrels bury acorns in the fall?',
-    options: ['To build tall wooden nests', 'To help cats play outside', 'To save food for winter', 'To make the grass turn brown'],
+    options: ['To build soft wooden nests', 'To help yard cats play', 'To save food for winter', 'To make green grass brown'],
     answer: 2,
     explanation: '它们藏坚果是为了在寒冷的冬天有食物储备。',
   },
@@ -216,7 +216,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Max rolled his bike home slowly. The back tire had gone flat. His sister looked at the tiny hole. She patched the hole first. Then she showed Max how to pump air in. Soon the wheel felt firm.',
     question: 'What did Max’s sister do before pumping air into the tire?',
-    options: ['She painted the bicycle blue.', 'She bought a brand-new chain.', 'She removed the front basket.', 'She patched the tiny hole.'],
+    options: ['She painted the bike blue.', 'She bought a brand-new chain.', 'She took off the front basket.', 'She patched the tiny hole.'],
     answer: 3,
     explanation: '文中说 “after patching the tiny hole”，先补洞再打气。',
   },
@@ -227,7 +227,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Zoe opened the mailbox today. Inside was a postcard from Liam. The front showed waves on a sunny beach. On the back, Liam wrote a short note. He had learned to skip flat stones on water.',
     question: 'What did Liam share on the back of the postcard?',
-    options: ['A new skill he practiced at the beach', 'The directions to Zoe’s school', 'A list of groceries to buy', 'A complaint about rainy weather'],
+    options: ['A new skill at the beach', 'Directions to her school', 'A short list of groceries', 'Complaints about the rain'],
     answer: 0,
     explanation: '明信片背面写着他终于学会了打水漂。',
   },
@@ -238,7 +238,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Many bats fly at night. It is hard to see in the dark. Bats make tiny sounds as they fly. Those sounds bounce off insects. Bats listen carefully to the echoes. Then they know where to swoop.',
     question: 'How do echoes help bats at night?',
-    options: ['They scare away larger birds.', 'They show bats where insects are.', 'They help bats sleep while flying.', 'They make insects fly slower.'],
+    options: ['They scare larger birds.', 'They show where bugs are.', 'They help bats stay asleep.', 'They make bugs slow down.'],
     answer: 1,
     explanation: '蝙蝠发出声音后听回声，从而判断昆虫的准确位置。',
   },
@@ -247,9 +247,9 @@ export const LOW_QUESTIONS = [
     lexile: 480,
     title: 'The Quiet Reading Corner',
     passage:
-      'Mrs. Chen made a cozy reading corner. She put two beanbags by the bookshelf. A tall lamp stood beside them. Students who finished early could read there. Soon even reluctant readers worked neatly and fast.',
+      'Mrs. Chen made a cozy reading corner. She put two beanbags by the bookshelf. A tall lamp stood beside them. Students who finished early could read there. Soon even shy readers worked neatly and fast.',
     question: 'What effect did the new corner have on the class?',
-    options: ['Students stopped turning in homework.', 'The lamp broke every week.', 'More students grew eager to read after finishing work.', 'Everyone stayed outside during lunch.'],
+    options: ['Kids skipped homework daily.', 'The lamp broke every week.', 'More kids wanted to read.', 'All kids stayed outside.'],
     answer: 2,
     explanation: '原本不爱看书的学生也开始认真快做作业，好去阅读角看书。',
   },
@@ -260,7 +260,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Our teacher poured warm water into a glass jar. She placed a tray of ice on top. Soon a faint cloud formed inside the jar. Warm mist rose toward the icy lid. It met chilly air and cooled down fast.',
     question: 'Why did a faint cloud appear inside the jar?',
-    options: ['Ice cubes fell into the bottom.', 'The jar sat in bright sunlight.', 'Salt mixed into the water.', 'Warm mist cooled down near the icy lid.'],
+    options: ['Ice fell inside.', 'It sat in bright sun.', 'Salt mixed inside.', 'Warm mist cooled down.'],
     answer: 3,
     explanation: '暖水汽遇到瓶盖附近的冷空气迅速冷却凝结成雾状云。',
   },
@@ -271,7 +271,7 @@ export const LOW_QUESTIONS = [
     passage:
       'Owen checked his backpack twice. His library card was missing! He hurried to the front desk. He worried he could not borrow his book. The librarian smiled kindly. She looked up his name on the computer and lent it anyway.',
     question: 'How did Owen most likely feel at the end of the story?',
-    options: ['Relieved that he could still take the book.', 'Upset that the computer was broken.', 'Surprised that the library had closed.', 'Proud that he found his card outside.'],
+    options: ['Glad he could take the book.', 'Upset the computer broke.', 'Surprised it closed early.', 'Proud he found his card.'],
     answer: 0,
     explanation: '他原本担心借不到书，管理员查到姓名后依然借给了他，所以松了口气。',
   },
@@ -282,7 +282,7 @@ export const LOW_QUESTIONS = [
     passage:
       'School let out in the afternoon. Heavy drops tapped on the front steps. Hana saw her neighbor Noah nearby. He had no coat for the rain. She stepped beside him right away. She lifted her wide umbrella so both stayed dry.',
     question: 'What does Hana’s action show about her?',
-    options: ['She wanted Noah to carry her books.', 'She is kind and willing to share with others.', 'She forgot where her own house was.', 'She disliked walking in quiet streets.'],
+    options: ['To have him carry her bags.', 'She is kind and shares.', 'She forgot where she lived.', 'She disliked quiet streets.'],
     answer: 1,
     explanation: '她主动撑伞和没带雨具的邻居同行，体现友善与乐于分享。',
   },
@@ -291,9 +291,9 @@ export const LOW_QUESTIONS = [
     lexile: 540,
     title: 'Why Woodpeckers Tap',
     passage:
-      'Woodpeckers use strong beaks like tiny hammers. They drill narrow holes into tree bark. Inside, they hunt hidden beetles with long, sticky tongues. Each rapid tap sends a sharp shock. Their sturdy skulls absorb it safely.',
+      'Woodpeckers use strong beaks like tiny hammers. They drill thin holes into tree bark. Inside, they catch hidden bugs with long, sticky tongues. Each quick tap gives a sharp bump. Their strong skulls take that bump safely.',
     question: 'Why don’t woodpeckers easily hurt their heads while tapping?',
-    options: ['They tap only on soft leaves.', 'Their feathers cover the entire beak.', 'Their strong skulls soak up the impact.', 'They never hit the tree more than once.'],
+    options: ['They tap only on soft green leaves.', 'Their feathers cover the whole beak.', 'Their strong skulls take the shock.', 'They never hit one tree more than once.'],
     answer: 2,
     explanation: '最后一句明确说明坚固的头骨吸收了快速敲击产生的冲击力。',
   },
@@ -304,7 +304,7 @@ export const LOW_QUESTIONS = [
     passage:
       'At noon, Ravi opened his school bag. He gasped in surprise. His lunchbox was still on the kitchen table at home! He started to worry. Right then, his friend Tessa smiled. She split her sandwich in half and shared one piece.',
     question: 'What problem did Ravi face at noon?',
-    options: ['He lost his notebook on the bus.', 'He forgot his gym shoes at home.', 'He spilled soup on his shirt.', 'He had left his lunch at home.'],
+    options: ['He lost his notebook today.', 'He forgot his gym shoes.', 'He spilled hot soup on it.', 'He left his lunch at home.'],
     answer: 3,
     explanation: '他的午餐盒还落在家里餐桌上，朋友把三明治分给了他一半。',
   },
